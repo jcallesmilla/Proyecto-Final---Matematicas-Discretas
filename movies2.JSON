@@ -1,0 +1,5069 @@
+{
+    "id": "1",
+    "title": "The Shawshank Redemption",
+    "genre": [
+        "Drama"
+    ],
+    "year": 1994,
+    "rating": 9.3,
+    "description": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNDE3ODcxYzMtY2YzZC00NmNlLWJiNDMtZDViZWM2MzIxZDYwXkEyXkFqcGdeQXVyNjAwNDUxODI@._V1_SX300.jpg",
+    "stream_url": ""
+}
+{
+    "id": "2",
+    "title": "The Godfather",
+    "genre": [
+        "Crime",
+        "Drama"
+    ],
+    "year": 1972,
+    "rating": 9.2,
+    "description": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BM2MyNjYxNmUtYTAwNi00MTYxLWJmNWYtYzZlODY3ZTk3OTFlXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "3",
+    "title": "The Dark Knight",
+    "genre": [
+        "Action",
+        "Crime",
+        "Drama"
+    ],
+    "year": 2008,
+    "rating": 9.0,
+    "description": "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "4",
+    "title": "The Godfather Part II",
+    "genre": [
+        "Crime",
+        "Drama"
+    ],
+    "year": 1974,
+    "rating": 9.0,
+    "description": "The early life and career of Vito Corleone in 1920s New York City is portrayed, while his son Michael expands and tightens his grip on the family crime syndicate.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMWMwMGQzZTItY2JlNC00OWRiLTgwMjgtNjE4MDc3ODVkNzNlXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "5",
+    "title": "12 Angry Men",
+    "genre": [
+        "Crime",
+        "Drama"
+    ],
+    "year": 1957,
+    "rating": 9.0,
+    "description": "The jury in a New York City murder trial is frustrated by a single member whose skeptical caution forces them to more carefully consider the evidence before jumping to a hasty verdict.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMWU4N2FjNzYtNTVkNC00NzQ0LTg0MjAtNTJhMTU1NjNkYmQ2XkEyXkFqcGdeQXVyNjc1NTYyMjg@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "6",
+    "title": "Schindler's List",
+    "genre": [
+        "Biography",
+        "Drama",
+        "History"
+    ],
+    "year": 1993,
+    "rating": 9.0,
+    "description": "In German-occupied Poland during World War II, industrialist Oskar Schindler gradually becomes concerned for his Jewish workforce after witnessing their persecution by the Nazis.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNDE4OTFjMjctNzIwNy00MTE1LWIwOTQtYTI4ZGUyNWQ1ZWM4XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "7",
+    "title": "The Lord of the Rings: The Return of the King",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Drama"
+    ],
+    "year": 2003,
+    "rating": 9.0,
+    "description": "Gandalf and Aragorn lead the World of Men against Sauron's army to draw his gaze from Frodo and Sam as they approach Mount Doom with the One Ring.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNzA5ZDJhZWMtOWQ5NS00ZjZlLWIyMTgtYzk5Y2M3ZDVmMDk1XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "8",
+    "title": "Pulp Fiction",
+    "genre": [
+        "Crime",
+        "Drama"
+    ],
+    "year": 1994,
+    "rating": 8.9,
+    "description": "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNGNhMDIzZTUtNTBlZi00MTRlLWFjM2ItYzViMjE3YzI5MjljXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "9",
+    "title": "Schindler's List",
+    "genre": [
+        "Biography",
+        "Drama",
+        "History"
+    ],
+    "year": 1993,
+    "rating": 9.0,
+    "description": "In German-occupied Poland during World War II, industrialist Oskar Schindler gradually becomes concerned for his Jewish workforce after witnessing their persecution by the Nazis.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNDE4OTFjMjctNzIwNy00MTE1LWIwOTQtYTI4ZGUyNWQ1ZWM4XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "10",
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Drama"
+    ],
+    "year": 2001,
+    "rating": 8.8,
+    "description": "A meek Hobbit from the Shire and eight companions set out on a journey to destroy the powerful One Ring and save Middle-earth from the Dark Lord Sauron.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BN2EyZjM3NzUtNWUzMi00MTgxLWI0NTctMzY4M2VlOTdjZWRiXkEyXkFqcGdeQXVyNDUzOTQ5MjY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "11",
+    "title": "Il buono, il brutto, il cattivo",
+    "genre": [
+        "Adventure",
+        "Western"
+    ],
+    "year": 1966,
+    "rating": 8.8,
+    "description": "A bounty hunting scam joins two men in an uneasy alliance against a third in a race to find a fortune in gold buried in a remote cemetery.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNjJlYmNkZGItM2NhYy00MjlmLTk5NmQtNjg1NmM2ODU4OTMwXkEyXkFqcGdeQXVyMjUzOTY1NTc@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "12",
+    "title": "Forrest Gump",
+    "genre": [
+        "Drama",
+        "Romance"
+    ],
+    "year": 1994,
+    "rating": 8.8,
+    "description": "The presidencies of Kennedy and Johnson, the Vietnam War, the Watergate scandal and other historical events unfold from the perspective of an Alabama man with an IQ of 75.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNWIwODRlZTUtY2U3ZS00Yjg3LWJjYTAtNGZkMWZiYzE1OTFhXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "13",
+    "title": "Fight Club",
+    "genre": [
+        "Drama"
+    ],
+    "year": 1999,
+    "rating": 8.8,
+    "description": "An insomniac office worker and a devil-may-care soap maker form an underground fight club that evolves into much more.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNDIzNDU0YzEtYzE5Ni00ZjlkLTk5ZjgtNjM3NWE4YzA3Nzk3XkEyXkFqcGdeQXVyMjUzOTY1NTc@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "14",
+    "title": "Inception",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+    ],
+    "year": 2010,
+    "rating": 8.8,
+    "description": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "15",
+    "title": "The Lord of the Rings: The Two Towers",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Drama"
+    ],
+    "year": 2002,
+    "rating": 8.7,
+    "description": "While Frodo and Sam edge closer to Mordor with the help of the shifty Gollum, the divided fellowship makes a stand against Sauron's new ally, Saruman, and his hordes of Isengard.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZGMxZTdjZmYtMmE2Ni00ZTdkLWI5NTgtNjlmMjBiNzU2MmI5XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "16",
+    "title": "The Matrix",
+    "genre": [
+        "Action",
+        "Sci-Fi"
+    ],
+    "year": 1999,
+    "rating": 8.7,
+    "description": "When a beautiful stranger leads computer hacker Neo to a forbidding underworld, he discovers the shocking truth--the life he knows is the elaborate deception of an evil cyber-intelligence.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNzQzOTk3OTAtNDQ0Zi00ZTVkLWI0MTEtMDllZjNkYzNjNTc3XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "17",
+    "title": "Goodfellas",
+    "genre": [
+        "Biography",
+        "Crime",
+        "Drama"
+    ],
+    "year": 1990,
+    "rating": 8.7,
+    "description": "The story of Henry Hill and his life in the mob, covering his relationship with his wife Karen Hill and his mob partners Jimmy Conway and Tommy DeVito in the Italian-American crime syndicate.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BY2NkZjEzMDItZTVmMi00YzE3LWIwNjQtOWRmNjFmNmFiZmJkXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "18",
+    "title": "One Flew Over the Cuckoo's Nest",
+    "genre": [
+        "Drama"
+    ],
+    "year": 1975,
+    "rating": 8.7,
+    "description": "A criminal pleads insanity and is admitted to a mental institution, where he rebels against the oppressive nurse and rallies up the scared patients.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZjA0OWVhOTAtYWQxNi00YzNhLWI4ZjYtNjFjZTEyYjJlNDVlL2ltYWdlL2ltYWdlXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "19",
+    "title": "Se7en",
+    "genre": [
+        "Crime",
+        "Drama",
+        "Mystery"
+    ],
+    "year": 1995,
+    "rating": 8.6,
+    "description": "Two detectives, a rookie and a veteran, hunt a serial killer who uses the seven deadly sins as his motives.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTUwODM5MTctZjczMi00OTk4LTg3NWUtNmVhMTAzNTNjYjcyXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "20",
+    "title": "It's a Wonderful Life",
+    "genre": [
+        "Drama",
+        "Family",
+        "Fantasy"
+    ],
+    "year": 1946,
+    "rating": 8.6,
+    "description": "An angel is sent from Heaven to help a desperately frustrated businessman by showing him what life would have been like if he had never existed.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZjc4NDZhZWMtNGEzYS00ZWU2LThlM2ItNTA0YzA0MTc2MjNjXkEyXkFqcGdeQXVyNjUwNzk3NDc@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "21",
+    "title": "Seven Samurai",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Drama"
+    ],
+    "year": 1954,
+    "rating": 8.6,
+    "description": "A poor village under attack by bandits recruits seven unemployed samurai to help them defend themselves.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNOWF4ZGI1ZDctZGY4NS00MmI0LThiNGItZmFkZWJiZDE2ZjZlXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "22",
+    "title": "The Silence of the Lambs",
+    "genre": [
+        "Crime",
+        "Drama",
+        "Thriller"
+    ],
+    "year": 1991,
+    "rating": 8.6,
+    "description": "A young F.B.I. cadet must receive the help of an incarcerated and manipulative cannibal killer to help catch another serial killer, a madman who skins his victims.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNjNhZTk0ZmEtNjJhMi00YzFlLWE1MmEtYzM1M2ZmMGMwMTU4XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "23",
+    "title": "Interstellar",
+    "genre": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+    ],
+    "year": 2014,
+    "rating": 8.6,
+    "description": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZjdkOTU3MDktN2IxOS00OGEyLWFmMjktY2FiMmZkNWIyODZiXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "24",
+    "title": "Saving Private Ryan",
+    "genre": [
+        "Drama",
+        "War"
+    ],
+    "year": 1998,
+    "rating": 8.6,
+    "description": "Following the Normandy Landings, a group of U.S. soldiers go behind enemy lines to retrieve a paratrooper whose brothers have been killed in action.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZjhkMDM4MWItZTVjOC00ZDRhLThmYTAtM2I5NzBmNmNlMzI1XkEyXkFqcGdeQXVyNDYyMDk5MTU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "25",
+    "title": "The Green Mile",
+    "genre": [
+        "Crime",
+        "Drama",
+        "Fantasy"
+    ],
+    "year": 1999,
+    "rating": 8.6,
+    "description": "The lives of guards on Death Row are affected by one of their charges: a black man accused of child murder and rape, yet who has a mysterious gift.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTUxMzQyNjA5MF5BMl5BanBnXkFtZTYwOTU2NTY3._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "26",
+    "title": "Spirited Away",
+    "genre": [
+        "Animation",
+        "Adventure",
+        "Family"
+    ],
+    "year": 2001,
+    "rating": 8.6,
+    "description": "During her family's move to the suburbs, a sullen 10-year-old girl wanders into a world ruled by gods, witches, and spirits, where humans are changed into beasts.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjlmZmI5MDctNDE2YS00YWE0LWE5ZWItZDBhYWQ0NTcxNWRhXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "27",
+    "title": "Life is Beautiful",
+    "genre": [
+        "Comedy",
+        "Drama",
+        "Romance"
+    ],
+    "year": 1997,
+    "rating": 8.6,
+    "description": "When an open-minded Jewish waiter and his son become victims of the Holocaust, he uses a perfect mixture of will, humor, and imagination to protect his son from the dangers around their camp.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYmJmM2Q4NmMtYThmNC00ZjRlLTk3ZjEtZDlhZWU4NTA4ZjM0XkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "28",
+    "title": "Star Wars: Episode V - The Empire Strikes Back",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+    ],
+    "year": 1980,
+    "rating": 8.7,
+    "description": "After the Rebels are brutally overpowered by the Empire on the ice planet Hoth, Luke Skywalker begins Jedi training with Yoda, while his friends are pursued by Darth Vader.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYmU1NDRjNDgtMzhiMi00NjZmLTg5NGItZDNiZjU5NTU4OTE0XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "29",
+    "title": "The Departed",
+    "genre": [
+        "Crime",
+        "Drama",
+        "Thriller"
+    ],
+    "year": 2006,
+    "rating": 8.5,
+    "description": "An undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTI1MTY2OTIxNV5BMl5BanBnXkFtZTYwNjQ4NjY3._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "30",
+    "title": "Terminator 2: Judgment Day",
+    "genre": [
+        "Action",
+        "Sci-Fi"
+    ],
+    "year": 1991,
+    "rating": 8.5,
+    "description": "A cyborg, identical to the one who failed to kill Sarah Connor, must now protect her teenage son John Connor from a more advanced and powerful cyborg.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMGU2NzRmZjUtOGUxa2ItZWIzOGEyMzU4ZjA3Zjc3Zjk4MmVmXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "31",
+    "title": "Back to the Future",
+    "genre": [
+        "Adventure",
+        "Comedy",
+        "Sci-Fi"
+    ],
+    "year": 1985,
+    "rating": 8.5,
+    "description": "Marty McFly, a 17-year-old high school student, is accidentally sent thirty years into the past in a time-traveling DeLorean invented by his close friend, the eccentric scientist Doc Brown.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZmU0M2Y1OGUtZjIxNi00ZjBkLTg1MjgtOWIyNThiZWIwYjRiXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "32",
+    "title": "The Prestige",
+    "genre": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+    ],
+    "year": 2006,
+    "rating": 8.5,
+    "description": "After a tragic accident, two stage magicians engage in a battle to create the ultimate illusion while sacrificing everything they have to outwit each other.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjA4NDI0MTIxNF5BMl5BanBnXkFtZTYwNTM0MzY2._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "33",
+    "title": "Rear Window",
+    "genre": [
+        "Mystery",
+        "Thriller"
+    ],
+    "year": 1954,
+    "rating": 8.5,
+    "description": "A recuperating photographer spies on his neighbors from his apartment window and becomes convinced one of them has committed murder.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNGUxYWM3M2MtMGM3Mi00ZmRiLWE2NjItZTQwOWIwYTNiNWYxXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "34",
+    "title": "Raiders of the Lost Ark",
+    "genre": [
+        "Action",
+        "Adventure"
+    ],
+    "year": 1981,
+    "rating": 8.4,
+    "description": "In 1936, archaeologist and adventurer Indiana Jones is hired by the U.S. government to find the Ark of the Covenant before the Nazis.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjA0ODEzMTc1Nl5BMl5BanBnXkFtZTcwODM2MjAxNA@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "35",
+    "title": "Whiplash",
+    "genre": [
+        "Drama",
+        "Music"
+    ],
+    "year": 2014,
+    "rating": 8.5,
+    "description": "A promising young drummer enrolls at a cut-throat music conservatory where his dreams of greatness are mentored by an instructor who will stop at nothing to realize a student's potential.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTA5NDZlZGUtMjAxOS00YTRkLTkwYmMtYWQ0NWEwZDZiNjEzXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "36",
+    "title": "Gladiator",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Drama"
+    ],
+    "year": 2000,
+    "rating": 8.5,
+    "description": "A former Roman General sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMDliMmNhNDEtODUyOS00MjNlLTgxODEtN2U3NzIxMGVkZTA1L2ltYWdlXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "37",
+    "title": "The Lion King",
+    "genre": [
+        "Animation",
+        "Adventure",
+        "Drama"
+    ],
+    "year": 1994,
+    "rating": 8.5,
+    "description": "Lion prince Simba and his father are targeted by his scheming uncle, Scar, who wants Mufasa's throne for himself.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYTYxNGMyZTYtMjE3MS00MGQwLWFmNjQtZGJhMzhkYTZhMzQxXkEyXkFqcGdeQXVyNjY5NDU4NzI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "38",
+    "title": "Apocalypse Now",
+    "genre": [
+        "Drama",
+        "Mystery",
+        "War"
+    ],
+    "year": 1979,
+    "rating": 8.4,
+    "description": "A U.S. Army officer serving in Vietnam is tasked with assassinating a renegade Special Forces Colonel who sees himself as a god.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMDdhOGJlNzUtNGUxNS00ZmQ4LWJiMWMtYjY4YTgzZDZiNjM3XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "39",
+    "title": "The Pianist",
+    "genre": [
+        "Biography",
+        "Drama",
+        "Music"
+    ],
+    "year": 2002,
+    "rating": 8.5,
+    "description": "A Polish Jewish musician struggles to survive the destruction of the Warsaw ghetto of World War II.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOWRiZDIxZjktMTA1NC00MDQ2LWEzMjUtMTliZmY3NjQ3ODJiXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "40",
+    "title": "Alien",
+    "genre": [
+        "Horror",
+        "Sci-Fi"
+    ],
+    "year": 1979,
+    "rating": 8.4,
+    "description": "After a space merchant vessel receives an unknown transmission as a distress call, one of the crew is attacked by a mysterious life form and they soon realize that its life cycle has merely begun.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOGQzZTBjMjQtOTVmMS00NGE1LWEyMmEtEGViZjE2ZjQ1MWRlXkEyXkFqcGdeQXVyMjUzOTY1NTc@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "41",
+    "title": "Parasite",
+    "genre": [
+        "Comedy",
+        "Drama",
+        "Thriller"
+    ],
+    "year": 2019,
+    "rating": 8.5,
+    "description": "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYWZjMjk3ZTItODQ2ZC00NTY5LWE0ZDYtZTI3MjcwN2Q5NTVkXkEyXkFqcGdeQXVyODk4OTc3MTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "42",
+    "title": "Avengers: Infinity War",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+    ],
+    "year": 2018,
+    "rating": 8.4,
+    "description": "The Avengers and their allies must be willing to sacrifice all in an attempt to defeat the powerful Thanos before his blitz of devastation and ruin puts an end to the universe.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjMxNjY2MDU1OV5BMl5BanBnXkFtZTgwNzY1MTUwNTM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "43",
+    "title": "Django Unchained",
+    "genre": [
+        "Drama",
+        "Western"
+    ],
+    "year": 2012,
+    "rating": 8.4,
+    "description": "With the help of a German bounty hunter, a freed slave sets out to rescue his wife from a brutal Mississippi plantation owner.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjIyNTQ5NjQ1OV5BMl5BanBnXkFtZTcwODg1MDU4OA@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "44",
+    "title": "The Shining",
+    "genre": [
+        "Drama",
+        "Horror"
+    ],
+    "year": 1980,
+    "rating": 8.4,
+    "description": "A family heads to an isolated hotel for the winter where a sinister presence influences the father into violence, while his psychic son sees horrific forebodings from both the past and the future.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZWFlYmY2MGItZjVkYy00MGExLTk0NTgtNjZhMTBpNGZhNjM2XkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "45",
+    "title": "Joker",
+    "genre": [
+        "Crime",
+        "Drama",
+        "Thriller"
+    ],
+    "year": 2019,
+    "rating": 8.4,
+    "description": "In Gotham City, mentally troubled comedian Arthur Fleck is disregarded and mistreated by society. He then embarks on a downward spiral of revolution and bloody crime.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNGVjNWI4ZGUtNzE0MS00YTJmLWE0ZDctN2ZiYTk2YmI3NTYyXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "46",
+    "title": "Oldboy",
+    "genre": [
+        "Action",
+        "Drama",
+        "Mystery"
+    ],
+    "year": 2003,
+    "rating": 8.4,
+    "description": "After being kidnapped and imprisoned for fifteen years, Oh Dae-Su is released, only to find that he must find his captor in five days.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTI3NTQyMzU5M15BMl5BanBnXkFtZTcwMTM2MjgyMQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "47",
+    "title": "Paths of Glory",
+    "genre": [
+        "Drama",
+        "War"
+    ],
+    "year": 1957,
+    "rating": 8.4,
+    "description": "After refusing to attack an enemy position, a general accuses the soldiers of cowardice and their commanding officer must defend them.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTI5MTgxNDQ2NV5BMl5BanBnXkFtZTcwNjY3NzEzMQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "48",
+    "title": "Dr. Strangelove",
+    "genre": [
+        "Comedy",
+        "War"
+    ],
+    "year": 1964,
+    "rating": 8.4,
+    "description": "An American general orders a nuclear first-strike against the Soviet Union, triggering a crisis among the president's advisors and a Soviet colonel who is unable to stand down the bombers.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZWI3ZTMxNjctMjdlNS00NmUwLWFiM2MtZDcwNTkwOTZjZTdhXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "49",
+    "title": "WALL·E",
+    "genre": [
+        "Animation",
+        "Adventure",
+        "Family"
+    ],
+    "year": 2008,
+    "rating": 8.4,
+    "description": "In the distant future, a small waste-collecting robot inadvertently embarks on a space journey that will ultimately decide the fate of mankind.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjExMTg5OTU0NF5BMl5BanBnXkFtZTcwMjMxMzMzMw@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "50",
+    "title": "American History X",
+    "genre": [
+        "Crime",
+        "Drama"
+    ],
+    "year": 1998,
+    "rating": 8.5,
+    "description": "A former neo-nazi skinhead tries to prevent his younger brother from going down the same wrong path that he did.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZTJhN2FkYWEtMGI0My00YWQ4LThmNmItYjQ3ODljNzQwZTQwL2ltYWdlL2ltYWdlXkEyXkFqcGdeQXVyNjc1NTYyMjg@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "51",
+    "title": "Memento",
+    "genre": [
+        "Mystery",
+        "Thriller"
+    ],
+    "year": 2000,
+    "rating": 8.4,
+    "description": "A man with short-term memory loss attempts to track down his wife's murderer.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZTcyNjk1MjgtOWI3ZC00YzU0LWE1ZWUtMmIzMTY4MjUzZTA4XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "52",
+    "title": "Coco",
+    "genre": [
+        "Animation",
+        "Adventure",
+        "Family"
+    ],
+    "year": 2017,
+    "rating": 8.4,
+    "description": "Aspiring musician Miguel, confronted with his family's ancestral ban on music, enters the Land of the Dead to find his great-great-grandfather, a legendary singer.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYjQ5NjM0Y2YtNjZkNC00ZDhkLWJjMWItN2QyNzFkMDE3ZjAxXkEyXkFqcGdeQXVyODIxMzk1NjA@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "53",
+    "title": "Full Metal Jacket",
+    "genre": [
+        "Drama",
+        "War"
+    ],
+    "year": 1987,
+    "rating": 8.3,
+    "description": "A pragmatic U.S. Marine observes the dehumanizing effects the Vietnam War has on his fellow recruits from their brutal boot camp training to the bloody street fighting in Hue.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNzkxODk0NjEtYjc4Mi00ZTViLTBkZTItYTQwMjYwMjI3NmNkXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "54",
+    "title": "Toy Story",
+    "genre": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+    ],
+    "year": 1995,
+    "rating": 8.3,
+    "description": "A cowboy doll is profoundly threatened and jealous when a new spaceman figure supplants him as top toy in a boy's room.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMDU2ZWJlMjktMTRhMy00ZTA5LWEzNDgtYmNmZTEwZTViZWJkXkEyXkFqcGdeQXVyNDQ2OTk4MzI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "55",
+    "title": "Cinema Paradiso",
+    "genre": [
+        "Drama",
+        "Romance"
+    ],
+    "year": 1988,
+    "rating": 8.5,
+    "description": "A filmmaker recalls his childhood when falling in love with the pictures at the cinema of his home village and forms a deep friendship with the cinema's projectionist.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BM2ZkOGMzMGMtNDFiNi00MDhkLWFjZmUtMjdmODZkNWM4ZTA1XkEyXkFqcGdeQXVyMTAwMzUyMzUy._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "56",
+    "title": "Alien: Covenant",
+    "genre": [
+        "Horror",
+        "Sci-Fi"
+    ],
+    "year": 2017,
+    "rating": 6.4,
+    "description": "The crew of a colony ship, bound for a remote planet, discover an uncharted paradise with a threat beyond their imagination, and must attempt a harrowing escape.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYmYxMmQwMzAtODk4YS00ODcyLWFmOGEtOGNjYjRkMzNhOTdhXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "57",
+    "title": "The Intouchables",
+    "genre": [
+        "Biography",
+        "Comedy",
+        "Drama"
+    ],
+    "year": 2011,
+    "rating": 8.5,
+    "description": "After he becomes a quadriplegic from a paragliding accident, an aristocrat hires a young man from the projects to be his caregiver.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTYxNDA3MDQwNl5BMl5BanBnXkFtZTcwNTU4Mzc1Nw@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "58",
+    "title": "Grave of the Fireflies",
+    "genre": [
+        "Animation",
+        "Drama",
+        "War"
+    ],
+    "year": 1988,
+    "rating": 8.5,
+    "description": "A young boy and his little sister struggle to survive in Japan during World War II.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZmY2NjUzNDQtNTgxNC00M2Q4LTljOWQtMjNjNDBjNWI4ZTY2XkEyXkFqcGdeQXVyNTA4NTY0NTk@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "59",
+    "title": "Princess Mononoke",
+    "genre": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+    ],
+    "year": 1997,
+    "rating": 8.4,
+    "description": "On a journey to find the cure for a Tatarigami's curse, Ashitaka finds himself in the middle of a war between the forest gods and Tatara, a mining colony.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNGIzY2IzODQtNThmMi00ZDE4LWI5YzAtNzNlZTM1ZjYyYjUyXkEyXkFqcGdeQXVyODEzNjM5OTQ@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "60",
+    "title": "Avengers: Endgame",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Drama"
+    ],
+    "year": 2019,
+    "rating": 8.4,
+    "description": "After the devastating events of Avengers: Infinity War, the universe is in ruins. With the help of remaining allies, the Avengers assemble once more in order to reverse Thanos' actions and restore balance to the universe.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTc5MDE2ODcwNV5BMl5BanBnXkFtZTgwMzI2NzQ2NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "61",
+    "title": "Witness for the Prosecution",
+    "genre": [
+        "Crime",
+        "Drama",
+        "Mystery"
+    ],
+    "year": 1957,
+    "rating": 8.4,
+    "description": "A veteran British barrister must defend his client in a murder trial that has surprising twists.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTg4MDk1ODExN15BMl5BanBnXkFtZTgwNTA4NTMxMTE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "62",
+    "title": "Braveheart",
+    "genre": [
+        "Biography",
+        "Drama",
+        "History"
+    ],
+    "year": 1995,
+    "rating": 8.4,
+    "description": "Scottish warrior William Wallace leads his countrymen in a rebellion to free his homeland from the tyranny of King Edward I of England.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMzkzMmU0YTYtOWM3My00YzBmLWI0YzctOGYyNTkwMWE5OWM4XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "63",
+    "title": "Requiem for a Dream",
+    "genre": [
+        "Drama"
+    ],
+    "year": 2000,
+    "rating": 8.3,
+    "description": "The drug-induced utopias of four Coney Island people are shattered when their addictions run deep.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTdiNzJlOWUtNWMwNS00NmFlLWI0YTEtZmI3YjIzZWUyY2Y3XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "64",
+    "title": "2001: A Space Odyssey",
+    "genre": [
+        "Mystery",
+        "Sci-Fi"
+    ],
+    "year": 1968,
+    "rating": 8.3,
+    "description": "After discovering a mysterious artifact buried beneath the Lunar surface, mankind sets off on a quest to find its origins with help from intelligent supercomputer H.A.L. 9000.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMmNlYzRiNDctZWNhMi00MzI4LThkZTctZTM3ZTg2NDQ5NTk1XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "65",
+    "title": "Reservoir Dogs",
+    "genre": [
+        "Crime",
+        "Drama",
+        "Thriller"
+    ],
+    "year": 1992,
+    "rating": 8.3,
+    "description": "When a simple jewelry heist goes horribly wrong, the surviving criminals begin to suspect that one of them is a police informant.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZmExNmEwMTItZmQwMS00Nzg0LWE2ZmMtNWVlNmNhMjAxN2I3XkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "66",
+    "title": "The Great Dictator",
+    "genre": [
+        "Comedy",
+        "Drama",
+        "War"
+    ],
+    "year": 1940,
+    "rating": 8.4,
+    "description": "Dictator Adenoid Hynkel tries to expand his empire while a poor Jewish barber tries to avoid persecution from Hynkel's regime.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMmExYWJjNTktNGUyZS00ODhmLTkxYjAtNjNiNTZiZGNiZGI1XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "67",
+    "title": "Singin' in the Rain",
+    "genre": [
+        "Comedy",
+        "Musical",
+        "Romance"
+    ],
+    "year": 1952,
+    "rating": 8.3,
+    "description": "A silent film production company and cast make a difficult transition to sound films in 1927 Hollywood.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZDMyMzgyOWItMDkxOS00YTBmLThiMWMtYzE4YzBiYTNkNWIwXkEyXkFqcGdeQXVyNzYzODM3Mzg@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "68",
+    "title": "Casablanca",
+    "genre": [
+        "Drama",
+        "Romance",
+        "War"
+    ],
+    "year": 1942,
+    "rating": 8.5,
+    "description": "A cynical expatriate American cafe owner struggles to decide whether or not to help his former lover and her fugitive husband escape the Nazis in French Morocco.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BY2IzZGY2YmEtYzljNS00NTM5LTgwMzUtMzM1NjQ4NGI0OTk0XkEyXkFqcGdeQXVyNDYyMDk5MTU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "69",
+    "title": "City of God",
+    "genre": [
+        "Crime",
+        "Drama"
+    ],
+    "year": 2002,
+    "rating": 8.6,
+    "description": "In the slums of Rio, two kids' paths diverge as one becomes a photographer and the other a drug dealer.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTMwYjc5ZmItYTFjZC00ZGQ3LThjYjYtZjgwNGM3MTNiMmQ2XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "70",
+    "title": "Once Upon a Time in the West",
+    "genre": [
+        "Western"
+    ],
+    "year": 1968,
+    "rating": 8.5,
+    "description": "A mysterious stranger with a harmonica joins forces with a notorious desperado to protect a widow and her land from a ruthless assassin working for the railroad.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BODQ3NDExMGYtZGEwNy00NGEwLWI4OTMtMzQ2YWQ3ZTcyMmIwXkEyXkFqcGdeQXVyMjUzOTY1NTc@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "71",
+    "title": "Psycho",
+    "genre": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+    ],
+    "year": 1960,
+    "rating": 8.5,
+    "description": "A secretary embezzles forty thousand dollars from her employer's client, goes on the run, and checks into a remote motel run by a young man under the domination of his mother.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNTQwNDM1YzItNDAxZC00NWY2LTk0M2UtNDIwNWI5OGUyNWUxXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "72",
+    "title": "Sunset Boulevard",
+    "genre": [
+        "Drama",
+        "Film-Noir"
+    ],
+    "year": 1950,
+    "rating": 8.4,
+    "description": "A screenwriter develops a dangerous relationship with a faded film star determined to make a Hollywood comeback.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTU0NTkyNzYwMF5BMl5BanBnXkFtZTgwMDU0NDk5MTI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "73",
+    "title": "The Usual Suspects",
+    "genre": [
+        "Crime",
+        "Mystery",
+        "Thriller"
+    ],
+    "year": 1995,
+    "rating": 8.5,
+    "description": "A sole survivor tells of the twisty events leading up to a horrific gun battle on a boat, which began when five criminals met at a seemingly random police lineup.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYTViNjMyNmUtNDFkNC00ZDRiLThjMjItZjc3YzQ2MDQ5Y2IyXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "74",
+    "title": "The Elephant Man",
+    "genre": [
+        "Biography",
+        "Drama"
+    ],
+    "year": 1980,
+    "rating": 8.2,
+    "description": "A Victorian surgeon rescues a heavily deformed man who is mistreated while scraping a living as a side-show freak. Behind his monstrous facade, there is revealed a person of intelligence and sensitivity.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMzk2NDcwMDg0N15BMl5BanBnXkFtZTcwMTM5MTI3NA@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "75",
+    "title": "Léon: The Professional",
+    "genre": [
+        "Action",
+        "Crime",
+        "Drama"
+    ],
+    "year": 1994,
+    "rating": 8.5,
+    "description": "12-year-old Mathilda is reluctantly taken in by Léon, a professional assassin, after her family is murdered. Léon and Mathilda form an unusual relationship, as she becomes his protégée and learns the assassin's trade.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BODllNWFkNGItNjBmNi00NmMwLWEyMzYtMzE5NzNmMDhkZmE0XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "76",
+    "title": "The Sting",
+    "genre": [
+        "Comedy",
+        "Crime",
+        "Drama"
+    ],
+    "year": 1973,
+    "rating": 8.3,
+    "description": "Two grifters team up to pull off the ultimate con.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNGU3NjQ4YWMtMDgwNS00ZjZiLThjNzAtZGZhZmNlNzFkMjNlXkEyXkFqcGdeQXVyMjUzOTY1NTc@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "77",
+    "title": "Monty Python and the Holy Grail",
+    "genre": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+    ],
+    "year": 1975,
+    "rating": 8.2,
+    "description": "King Arthur and his Knights of the Round Table embark on a surreal, low-budget search for the Holy Grail, encountering many slapstick and absurd obstacles along the way.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BN2IyNTE4YzUtZWU0Mi00MGIwLTgyMmQtMzQ4YzQxYWNlYWE2XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "78",
+    "title": "Apocalypse Now Redux",
+    "genre": [
+        "Drama",
+        "Mystery",
+        "War"
+    ],
+    "year": 2001,
+    "rating": 8.4,
+    "description": "Extended cut of the war epic film following a special agent's journey to assassinate a renegade colonel.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMDdhOGJlNzUtNGUxNS00ZmQ4LWJiMWMtYjY4YTgzZDZiNjM3XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "79",
+    "title": "Blade Runner 2049",
+    "genre": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+    ],
+    "year": 2017,
+    "rating": 8.0,
+    "description": "Young Blade Runner K's discovery of a long-buried secret leads him to track down former Blade Runner Rick Deckard, who's been missing for thirty years.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNzA1Njg4NzYxOV5BMl5BanBnXkFtZTgwODk5NjU3MzI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "80",
+    "title": "The Hunt",
+    "genre": [
+        "Drama"
+    ],
+    "year": 2012,
+    "rating": 8.3,
+    "description": "A teacher lives a lonely life, all the while struggling over his son's custody. His life slowly gets better as he finds love and receives good news from his son, but his new luck is about to be brutally shattered by an innocent little lie.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTg2NDg3ODg4NF5BMl5BanBnXkFtZTcwNzk3NTc3OA@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "81",
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "genre": [
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+    ],
+    "year": 2004,
+    "rating": 8.3,
+    "description": "When their relationship turns sour, a couple undergoes a medical procedure to have each other erased from their memories.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTY4NzcwODg3Nl5BMl5BanBnXkFtZTcwMTU2NTIwMw@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "82",
+    "title": "Come and See",
+    "genre": [
+        "Drama",
+        "Thriller",
+        "War"
+    ],
+    "year": 1985,
+    "rating": 8.4,
+    "description": "After finding an old rifle, a young boy joins the Soviet resistance movement against ruthless German forces and experiences the horrors of World War II.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNDI0MjIxNDc3MF5BMl5BanBnXkFtZTgwNzQ4MDgxNzE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "83",
+    "title": "Up",
+    "genre": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+    ],
+    "year": 2009,
+    "rating": 8.2,
+    "description": "78-year-old Carl Fredricksen travels to Paradise Falls in his house equipped with balloons, inadvertently taking a young stowaway.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTk3NDE2NzI4NF5BMl5BanBnXkFtZTgwNzE1MzEyMTE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "84",
+    "title": "Aliens",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+    ],
+    "year": 1986,
+    "rating": 8.3,
+    "description": "Fifty-seven years after surviving an apocalyptic attack aboard her space vessel by merciless space creatures, Officer Ripley awakens from hyper-sleep and tries to warn anyone who will listen about the predators.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZGU2OGY5ZTYtYjUwOS00ZWMzLWEzZGEtNGM5MTY1Y2VjNmI5XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "85",
+    "title": "A Clockwork Orange",
+    "genre": [
+        "Crime",
+        "Sci-Fi"
+    ],
+    "year": 1971,
+    "rating": 8.3,
+    "description": "In the future, a sadistic gang leader is imprisoned and participates in a conduct-aversion experiment, but it doesn't go as planned.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTY3MjM1Mzc4N15BMl5BanBnXkFtZTgwODM0MDMyMDE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "86",
+    "title": "Inside Out",
+    "genre": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+    ],
+    "year": 2015,
+    "rating": 8.2,
+    "description": "After young Riley is uprooted from her Midwest life and moved to San Francisco, her emotions - Joy, Fear, Anger, Disgust and Sadness - conflict on how best to navigate a new city, house, and school.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTgxMDQwMDk0OF5BMl5BanBnXkFtZTgwNjU5OTg2NDE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "87",
+    "title": "Toy Story 3",
+    "genre": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+    ],
+    "year": 2010,
+    "rating": 8.3,
+    "description": "The toys are mistakenly delivered to a day-care center instead of the attic right before Andy leaves for college, and it's up to Woody to convince the other toys that they weren't abandoned and to return home.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTgxOTY4Mjc0MF5BMl5BanBnXkFtZTcwNTA4MDQyMw@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "88",
+    "title": "1917",
+    "genre": [
+        "Drama",
+        "Thriller",
+        "War"
+    ],
+    "year": 2019,
+    "rating": 8.3,
+    "description": "April 6th, 1917. As a regiment assembles to wage war deep in enemy territory, two soldiers are assigned to race against time and deliver a message that will stop 1,600 men from walking straight into a deadly trap.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTdmNTFjNDEtNzg0My00ZjkxLTg1ZDAtZTdkMDc2ZmFiNWQ1XkEyXkFqcGdeQXVyNTAzNzgwNTg@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "89",
+    "title": "Das Boot",
+    "genre": [
+        "Drama",
+        "Thriller",
+        "War"
+    ],
+    "year": 1981,
+    "rating": 8.3,
+    "description": "The claustrophobic world of a WWII German U-boat; boredom, filth and sheer terror.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOWMwMmI0ZTYtMWI1NS00YTQ5LTliMzQtMTA2OWQ3YWIwMjM0XkEyXkFqcGdeQXVyMjUzOTY1NTc@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "90",
+    "title": "Downfall",
+    "genre": [
+        "Biography",
+        "Drama",
+        "History"
+    ],
+    "year": 2004,
+    "rating": 8.2,
+    "description": "Traudl Junge, the final secretary for Adolf Hitler, tells of the Nazi dictator's final days in his Berlin bunker at the end of WWII.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTU2OTM3MDU3Ml5BMl5BanBnXkFtZTcwNDExODMwMg@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "91",
+    "title": "Heat",
+    "genre": [
+        "Action",
+        "Crime",
+        "Drama"
+    ],
+    "year": 1995,
+    "rating": 8.3,
+    "description": "A group of professional bank robbers start to feel the heat from police when they unknowingly leave a clue at their latest heist.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYjZjNzFhMWItZjQyZS00OWVlLTgwYjktMjYxMDEwMGI0MzhmXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "92",
+    "title": "Snatch",
+    "genre": [
+        "Comedy",
+        "Crime"
+    ],
+    "year": 2000,
+    "rating": 8.3,
+    "description": "Unscrupulous boxing promoters, violent bookmakers, a Russian gangster, incompetent amateur robbers and supposedly Jewish jewelers fight to track down a priceless stolen diamond.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BBGQ0OTQ0NTYtMTNlMS00YmFlLWE4ZTctODk3MDQ3ZTFlNDA1XkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "93",
+    "title": "A Beautiful Mind",
+    "genre": [
+        "Biography",
+        "Drama"
+    ],
+    "year": 2001,
+    "rating": 8.2,
+    "description": "After John Nash, a brilliant but asocial mathematician, accepts secret work in cryptography, his life takes a turn for the nightmarish.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMzcwYWFkYzktZjAZNC00OGY1LWI4YTgtNzc5MzVjMDVmNjY0XkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "94",
+    "title": "Shoah",
+    "genre": [
+        "Documentary"
+    ],
+    "year": 1985,
+    "rating": 8.9,
+    "description": "An in-depth account of the Holocaust's systematic murders told by survivors, witnesses, and former Nazis.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjQ5OTE3NDgtM2ZjNi00M2QxLWE2ZmQtZDcwNjliMjY4ZDY2XkEyXkFqcGdeQXVyMTY5Nzc4MDY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "95",
+    "title": "The Truman Show",
+    "genre": [
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+    ],
+    "year": 1998,
+    "rating": 8.2,
+    "description": "An insurance salesman discovers his whole life is actually a reality TV show.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMDIzODcyY2EtMmY2MC00ZWVl LTg2YzgtODZiNjdhYWRmMDJhXkEyXkFqcGdeQXVyNDk3NzU2MTQ@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "96",
+    "title": "No Country for Old Men",
+    "genre": [
+        "Crime",
+        "Drama",
+        "Thriller"
+    ],
+    "year": 2007,
+    "rating": 8.2,
+    "description": "Violence and mayhem ensue after a hunter stumbles upon a drug deal gone wrong and more than two million dollars in cash near the Rio Grande.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjFjNjgyMzMtMDMzYy00OGZhLTkwNTktNGMzOWUxOTFkMWFkXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "97",
+    "title": "Pan's Labyrinth",
+    "genre": [
+        "Drama",
+        "Fantasy",
+        "War"
+    ],
+    "year": 2006,
+    "rating": 8.2,
+    "description": "In the Falangist Spain of 1944, the bookish young stepdaughter of a sadistic army officer escapes into an eerie but captivating fantasy world.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYzFjMThiYTYtYzE3NS00ZDk5LWJjZTUtYTQ0OTMxYTUwYzZhXkEyXkFqcGdeQXVyMjUzOTY1NTc@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "98",
+    "title": "There Will Be Blood",
+    "genre": [
+        "Drama"
+    ],
+    "year": 2007,
+    "rating": 8.2,
+    "description": "A story of family, religion, hatred, oil and madness, focusing on a turn-of-the-century prospector in the early days of the petroleum industry.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjAxODQ4MDU5NV5BMl5BanBnXkFtZTcwMDU4MjM1MQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "99",
+    "title": "Raging Bull",
+    "genre": [
+        "Biography",
+        "Drama",
+        "Sport"
+    ],
+    "year": 1980,
+    "rating": 8.2,
+    "description": "The life of boxer Jake LaMotta, whose violence and rage inside the ring often spilled over into his personal life to the detriment of his family and friends.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYjRiOTRmOWEtYjc0ZS00OGI2LWIwZDQtNTkxNmE5OGZmZWNiXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "100",
+    "title": "Bicycle Thieves",
+    "genre": [
+        "Drama"
+    ],
+    "year": 1948,
+    "rating": 8.3,
+    "description": "In postwar Rome, a working class man's bicycle is stolen. He and his son spend a day looking for it.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNmI0OWQ2MDctMzFhYy00ZjYxLTkzOGYtMGZiZTA2YzI1ZWM0XkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "101",
+    "title": "Good Will Hunting",
+    "genre": [
+        "Drama",
+        "Romance"
+    ],
+    "year": 1997,
+    "rating": 8.3,
+    "description": "Will Hunting, a janitor at MIT, has a gift for mathematics and is discovered after he solves a difficult graduate-level math problem.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTI0MzcwMjAzN15BMl5BanBnXkFtZTYwMjk1ODE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "102",
+    "title": "Toy Story 4",
+    "genre": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+    ],
+    "year": 2019,
+    "rating": 7.7,
+    "description": "When a new toy called Forky joins Woody and the gang, a road trip alongside old and new friends reveals how big the world can be for a toy.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTYzODQzYjQtZTc0MC00ZDJlLTkzMDgtOTk4YTNkYjFlZDM4XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "103",
+    "title": "Scarface",
+    "genre": [
+        "Crime",
+        "Drama"
+    ],
+    "year": 1983,
+    "rating": 8.3,
+    "description": "In 1980 Miami, a determined Cuban immigrant takes over a drug cartel and succumbs to greed.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNjdjNGQ4NDEtNTEwYS00MTgxLTliYzQtYzE2ZWRlYjE2ZmFlXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "104",
+    "title": "Mad Max: Fury Road",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+    ],
+    "year": 2015,
+    "rating": 8.1,
+    "description": "In a post-apocalyptic wasteland, a woman rebels against a tyrannical ruler in search for her homeland with the aid of a group of female prisoners, a psychotic worshiper and a drifter named Max.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BN2EwM2I5OWMtMGQyMi00Zjg1LWJkNTctZTdjYTA4OGUwZjMyXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "105",
+    "title": "The Sixth Sense",
+    "genre": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+    ],
+    "year": 1999,
+    "rating": 8.1,
+    "description": "A boy who communicates with spirits that don't know they're dead seeks the help of a disheartened child psychologist.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMWM4NTFhYjctNzUyNi00NGMwLTk3NTYtMDIyNTZmNzRlYzAyXkEyXkFqcGdeQXVyMTAwMzUyMzUy._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "106",
+    "title": "The Thing",
+    "genre": [
+        "Horror",
+        "Mystery",
+        "Sci-Fi"
+    ],
+    "year": 1982,
+    "rating": 8.1,
+    "description": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNGViZWZkZmUtYzE1My00ZGNlLWI4NzYtZWU5NWEwYjljNDRlXkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "107",
+    "title": "Harakiri",
+    "genre": [
+        "Action",
+        "Drama",
+        "Mystery"
+    ],
+    "year": 1962,
+    "rating": 8.6,
+    "description": "When a ronin requesting seppuku at a feudal lord's palace is told of the brutal suicide of another ronin who previously visited, he reveals how their pasts are intertwined.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYjBmYTQ1NjItZWU5MS00YjI0LTg2OTYtYmFkN2JkMmNiYWZkXkEyXkFqcGdeQXVyMjUzOTY1NTc@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "108",
+    "title": "Ikiru",
+    "genre": [
+        "Drama"
+    ],
+    "year": 1952,
+    "rating": 8.3,
+    "description": "A bureaucrat tries to find meaning in his life after he discovers he has terminal cancer.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZTMzYmU3OGMtYzI5YS00NGY5LWIzMGMtMWZkMGQ0NmY3ODA4XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "109",
+    "title": "Vertigo",
+    "genre": [
+        "Mystery",
+        "Romance",
+        "Thriller"
+    ],
+    "year": 1958,
+    "rating": 8.3,
+    "description": "A former San Francisco police detective juggles wrestling with his acrophobia and becoming obsessed with a hauntingly beautiful woman.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOGIwMmE0OTYtNjMzOS00OTZmLTk3MDktY2FhNmJjNzA4YjVjXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "110",
+    "title": "Spider-Man: Into the Spider-Verse",
+    "genre": [
+        "Animation",
+        "Action",
+        "Adventure"
+    ],
+    "year": 2018,
+    "rating": 8.4,
+    "description": "Teen Miles Morales becomes the Spider-Man of his universe, and must join with five spider-powered individuals from other dimensions to stop a threat for all realities.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjMwNDkxMTgzOF5BMl5BanBnXkFtZTgwNTkwNTQ3NjM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "111",
+    "title": "Fargo",
+    "genre": [
+        "Crime",
+        "Drama",
+        "Thriller"
+    ],
+    "year": 1996,
+    "rating": 8.1,
+    "description": "Jerry Lundegaard's inept crime falls apart due to his henchmen's bungling and the persistent police work of the quite pregnant Marge Gunderson.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNDJiZDgyZjctYmRjMS00ZjdkLTkwMTEtNGM1MTgxNGZmMDhiXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "112",
+    "title": "LA Confidential",
+    "genre": [
+        "Crime",
+        "Drama",
+        "Mystery"
+    ],
+    "year": 1997,
+    "rating": 8.2,
+    "description": "As corruption grows in 1950s LA, three policemen - the straight-laced, the brutal, and the sleazy - investigate a series of murders.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMDQ2YzEyZGItYWRiOS00ODU4LTkxOGEtNDQ5YTMzYjFhMTI4XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "113",
+    "title": "To Kill a Mockingbird",
+    "genre": [
+        "Crime",
+        "Drama"
+    ],
+    "year": 1962,
+    "rating": 8.3,
+    "description": "Atticus Finch, a lawyer in the Depression-era South, defends a Black man charged with the rape of a white woman.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNmVmYzcwNjgtMDgyOC00MWZmLTk1MDgtMWExNjQyMTJkNTk2XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "114",
+    "title": "Indiana Jones and the Last Crusade",
+    "genre": [
+        "Action",
+        "Adventure"
+    ],
+    "year": 1989,
+    "rating": 8.2,
+    "description": "When Dr. Henry Jones Sr. suddenly goes missing while pursuing the Holy Grail, eminent archaeologist and adventurer Dr. Henry Jones Jr. must partner up with a feisty female colleague to help bring his father home.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjNkMzc2N2QtNjVlNS00ZTk5LTg0MTgtMDM2ZWMwNjFkYjc2XkEyXkFqcGdeQXVyNDk3NzU2MTQ@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "115",
+    "title": "Star Wars: Episode IV - A New Hope",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+    ],
+    "year": 1977,
+    "rating": 8.6,
+    "description": "Luke Skywalker joins forces with a Jedi Knight, a cocky pilot, a Wookiee and two droids to save the galaxy from the Empire's world-destroying battle station.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTA5NjhiOTAtZWM0ZC00MWNhLThiMzEtZDFkOTk2OTU1ZDJlXkEyXkFqcGdeQXVyMTA4NDI1NTQx._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "116",
+    "title": "Metropolis",
+    "genre": [
+        "Drama",
+        "Sci-Fi"
+    ],
+    "year": 1927,
+    "rating": 8.3,
+    "description": "In a futuristic city sharply divided between the working class and the city planners, the son of the city's mastermind falls in love with a working-class prophet who predicts the coming of a savior to mediate their differences.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BY2ZiOTEyYmEtYmQzMy00YWI2LTllZGYtYzM1YjcwNzYwNDA1XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "117",
+    "title": "Three Billboards Outside Ebbing, Missouri",
+    "genre": [
+        "Crime",
+        "Drama"
+    ],
+    "year": 2017,
+    "rating": 8.1,
+    "description": "A mother personally challenges the local authorities to solve her daughter's murder when they fail to catch the culprit.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjI0ODczNjUzMl5BMl5BanBnXkFtZTgwMDU5MDk0MzI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "118",
+    "title": "The Dark Knight Rises",
+    "genre": [
+        "Action",
+        "Adventure"
+    ],
+    "year": 2012,
+    "rating": 8.4,
+    "description": "Eight years after the Joker's reign of anarchy, Batman, with the help of the enigmatic Catwoman, is forced from his exile to save Gotham City from the brutal guerrilla terrorist Bane.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTk4ODQzNDY3Ml5BMl5BanBnXkFtZTcwODA0NTM4Nw@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "119",
+    "title": "Warrior",
+    "genre": [
+        "Action",
+        "Drama",
+        "Sport"
+    ],
+    "year": 2011,
+    "rating": 8.1,
+    "description": "The youngest son of an alcoholic former boxer returns home, where he's trained by his father for competition in a mixed martial arts tournament - a path that puts him on a collision course with his older brother.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTk4ODQzNDY3Ml5BMl5BanBnXkFtZTcwNTQ0MTk1NA@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "120",
+    "title": "V for Vendetta",
+    "genre": [
+        "Action",
+        "Sci-Fi",
+        "Thriller"
+    ],
+    "year": 2005,
+    "rating": 8.2,
+    "description": "In a future British dystopian society, a shadowy freedom fighter, known only by the alias of V, plots to overthrow the tyrannical government - with the help of a young woman named Evey Hammond.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTI2NTQyOGgtOTMzOS00NTdiLWFjNWYtYzQ1NGUyNGEzMzBhXkEyXkFqcGdeQXVyNzQ1ODk3MTQ@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "121",
+    "title": "The Wolf of Wall Street",
+    "genre": [
+        "Biography",
+        "Comedy",
+        "Crime"
+    ],
+    "year": 2013,
+    "rating": 8.2,
+    "description": "Based on the true story of Jordan Belfort, from his rise to a wealthy stock-broker living the high life to his fall involving crime, corruption and the federal government.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjIxMjgxNTk0MF5BMl5BanBnXkFtZTgwNjIyOTg2MDE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "122",
+    "title": "Groundhog Day",
+    "genre": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+    ],
+    "year": 1993,
+    "rating": 8.0,
+    "description": "A weatherman finds himself inexplicably living the same day over and over again.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZWIxNzM5YzQtY2FmMS00Yjc3LWI1ZjUtNGVjMjMzZTIxZTIxXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "123",
+    "title": "Into the Wild",
+    "genre": [
+        "Adventure",
+        "Biography",
+        "Drama"
+    ],
+    "year": 2007,
+    "rating": 8.1,
+    "description": "After graduating from Emory University, top student and athlete Christopher McCandless abandons his possessions, gives his entire $24,000 savings account to charity and hitchhikes to Alaska to live in the wilderness.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNjI0MTI4MDk4MF5BMl5BanBnXkFtZTcwNTgyNjIxMQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "124",
+    "title": "Rocky",
+    "genre": [
+        "Drama",
+        "Sport"
+    ],
+    "year": 1976,
+    "rating": 8.1,
+    "description": "A small-time boxer gets a supremely rare chance to fight a heavy-weight champion in a bout in which he strives to go the distance for his self-respect.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNTBkMjg2MjYtZGJiOS00MWMxLWJjMjMtOTM2MDMxNWU5MWVlXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "125",
+    "title": "The Grand Budapest Hotel",
+    "genre": [
+        "Adventure",
+        "Comedy",
+        "Crime"
+    ],
+    "year": 2014,
+    "rating": 8.1,
+    "description": "A writer encounters the owner of an aging European hotel, who tells him of his early years serving as a lobby boy in the hotel's glorious years under an exceptional concierge.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMzM5NjUxOTEyMl5BMl5BanBnXkFtZTgwNjEyMDM0MDE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "126",
+    "title": "Gone with the Wind",
+    "genre": [
+        "Drama",
+        "History",
+        "Romance"
+    ],
+    "year": 1939,
+    "rating": 8.2,
+    "description": "A sheltered and manipulative Southern belle and a roguish profiteer face off in a turbulent romance as the society around them crumbles with the end of the Civil War.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYjUyZWZkM2UtMzYxYy00ZmQ3LWFmZTQtOGE2YjBkMTQ3ZWRhXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "127",
+    "title": "The Secret in Their Eyes",
+    "genre": [
+        "Crime",
+        "Drama",
+        "Mystery"
+    ],
+    "year": 2009,
+    "rating": 8.2,
+    "description": "A retired legal counselor writes a novel hoping to find closure for one of his past unresolved homicide cases and for his unreciprocated love with his superior - both of which still haunt him decades later.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTQyMzM3NDk5NF5BMl5BanBnXkFtZTcwNzM3NTM2Mg@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "128",
+    "title": "Chinatown",
+    "genre": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+    ],
+    "year": 1974,
+    "rating": 8.2,
+    "description": "A private detective hired to expose an adulterer in 1930s Los Angeles finds himself caught up in a web of deceit, corruption, and murder.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNGMzYmVhMTQtZDY1Mi00OThkLThkYzMtZTQ3ZmRlNTY4ZDQxXkEyXkFqcGdeQXVyMjUzOTY1NTc@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "129",
+    "title": "Pather Panchali",
+    "genre": [
+        "Drama"
+    ],
+    "year": 1955,
+    "rating": 8.4,
+    "description": "Impoverished priest Harihar Ray, dreaming of a better life for himself and his family, leaves his rural Bengal village in search of work.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYWFlOGFiNWEtMmUxNi00NTIzLTkwZDAtNjNjY2JkYzE2YTA5XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "130",
+    "title": "Barry Lyndon",
+    "genre": [
+        "Adventure",
+        "Drama",
+        "History"
+    ],
+    "year": 1975,
+    "rating": 8.1,
+    "description": "An Irish rogue wins the heart of a rich widow and assumes her dead husband's aristocratic position in 18th-century England.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNDIyYjgwNTU2OF5BMl5BanBnXkFtZTcwNDQxODgzNA@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "131",
+    "title": "The Deer Hunter",
+    "genre": [
+        "Drama",
+        "War"
+    ],
+    "year": 1978,
+    "rating": 8.1,
+    "description": "An in-depth examination of the ways in which the Vietnam War affects the lives of people in a small industrial town in Pennsylvania.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNDk2OGMzNjAtYzk3Mi00YzM4LTkxNDMtYjY2MDgwNjNkNzc5XkEyXkFqcGdeQXVyMjUzOTY1NTc@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "132",
+    "title": "All About Eve",
+    "genre": [
+        "Drama"
+    ],
+    "year": 1950,
+    "rating": 8.2,
+    "description": "A seemingly timid but secretly ruthless ingenue insinuates herself into the lives of an aging Broadway star and her circle of theater friends.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTY2MTAzODI5NV5BMl5BanBnXkFtZTgwMjEwMzExMjE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "133",
+    "title": "Taxi Driver",
+    "genre": [
+        "Crime",
+        "Drama"
+    ],
+    "year": 1976,
+    "rating": 8.2,
+    "description": "A mentally unstable veteran works as a nighttime taxi driver in New York City, where the perceived decadence and sleaze fuels his urge to become a vigilante and 'clean up' the city.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BM2M1MmVhNDgtNmI0YS00ZDNmLTkyNjctZTY5OGQ1NzdmNTM3XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "134",
+    "title": "Heat",
+    "genre": [
+        "Action",
+        "Crime",
+        "Drama"
+    ],
+    "year": 1995,
+    "rating": 8.3,
+    "description": "A group of professional bank robbers start to feel the heat from police when they unknowingly leave a clue at their latest heist.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYjZjNzFhMWItZjQyZS00OWVlLTgwYjktMjYxMDEwMGI0MzhmXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "135",
+    "title": "For a Few Dollars More",
+    "genre": [
+        "Western"
+    ],
+    "year": 1965,
+    "rating": 8.2,
+    "description": "Two bounty hunters with differing methods team up to track down a Western outlaw.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNWQ1OTMyMmMtNGQwNi00MTk0LWI5YjMtNjUyZTU5NWViYzVlXkEyXkFqcGdeQXVyMjUzOTY1NTc@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "136",
+    "title": "The Bridge on the Drina",
+    "genre": [
+        "Drama",
+        "History",
+        "War"
+    ],
+    "year": 1974,
+    "rating": 8.1,
+    "description": "Epic historical drama based on the Nobel-winning novel.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOGMxYmM3ZmItYzc1Yi00MmQ5LWFlYWItOGI2ZDk5OTUxNTYwXkEyXkFqcGdeQXVyMTg1OTkzNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "137",
+    "title": "Prisoners",
+    "genre": [
+        "Crime",
+        "Drama",
+        "Mystery"
+    ],
+    "year": 2013,
+    "rating": 8.1,
+    "description": "When Keller Dover's daughter and her friend go missing, he takes matters into his own hands as the police pursue multiple leads and the pressure mounts.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTg0NTIzMjQ1NV5BMl5BanBnXkFtZTcwNDc3MzM5OQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "138",
+    "title": "Spring, Summer, Fall, Winter... and Spring",
+    "genre": [
+        "Drama"
+    ],
+    "year": 2003,
+    "rating": 8.1,
+    "description": "As the seasons change and years pass, a Buddhist monk and his young apprentice experience the arc of life, love, sorrow, sin, and redemption.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNGFiMTU2ODUtZWMzNi00MjcwLTlhNGQtMzliOTU4MTQ5ZjZlXkEyXkFqcGdeQXVyMTAwMzUyMzUy._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "139",
+    "title": "Hotel Rwanda",
+    "genre": [
+        "Biography",
+        "Drama",
+        "History"
+    ],
+    "year": 2004,
+    "rating": 8.1,
+    "description": "A hotel manager in Rwanda shelters more than a thousand Tutsi refugees during their struggle against the Hutu militia.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BODc0OTU5ODM3OF5BMl5BanBnXkFtZTcwNjE5MjEzMw@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "140",
+    "title": "Platoon",
+    "genre": [
+        "Drama",
+        "War"
+    ],
+    "year": 1986,
+    "rating": 8.1,
+    "description": "A young recruit in Vietnam faces a moral crisis when confronted with the realities of war and the duality of man.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNjJlNDRmNmUtMzk5NC00ZTBkLWI0N2QtNzBlNGMwN2U2OTliXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "141",
+    "title": "Bride of Frankenstein",
+    "genre": [
+        "Horror",
+        "Sci-Fi"
+    ],
+    "year": 1935,
+    "rating": 7.8,
+    "description": "Mary Shelley reveals the hitherto untold story of the monster's mate.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYjJlOTM4MDgtMzA2OS00Y2MzLTg0ZmEtMjlhY2Q5NGU1NGFhXkEyXkFqcGdeQXVyNTgyNTA4MjM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "142",
+    "title": "Ben-Hur",
+    "genre": [
+        "Adventure",
+        "Drama",
+        "History"
+    ],
+    "year": 1959,
+    "rating": 8.1,
+    "description": "Judah Ben-Hur lives as a rich Jewish prince and merchant in Jerusalem at the beginning of the 1st century.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNjgwNjE1OTE3NV5BMl5BanBnXkFtZTgwMDk4NTE2MjE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "143",
+    "title": "Incendies",
+    "genre": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+    ],
+    "year": 2010,
+    "rating": 8.2,
+    "description": "Twins journey to the Middle East to discover their family history and fulfill their mother's last wishes.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjIxNTU4MzY4MF5BMl5BanBnXkFtZTcwMzM4ODY3NA@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "144",
+    "title": "Dune: Part Two",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Drama"
+    ],
+    "year": 2024,
+    "rating": 8.5,
+    "description": "Paul Atreides unites with Chani and the Fremen while seeking revenge against the conspirators who destroyed his family.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BN2QyZGU4ZDctOWMzMy00NTc5LThlOGQtOGY5ZDhhNWRhNDk3XkEyXkFqcGdeQXVyMDM2NDM2MQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "145",
+    "title": "Dune",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Drama"
+    ],
+    "year": 2021,
+    "rating": 8.0,
+    "description": "Feature adaptation of Frank Herbert's science fiction novel about the son of a noble family entrusted with the protection of the most valuable asset and most vital element in the galaxy.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BN2FjNmEyNWMtYzM0ZS00NjIyLTg5YzYtYThlMGVjNzE1OGViXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "146",
+    "title": "The Handmaiden",
+    "genre": [
+        "Drama",
+        "Mystery",
+        "Romance"
+    ],
+    "year": 2016,
+    "rating": 8.1,
+    "description": "A woman is hired as a handmaiden to a Japanese heiress, but secretly she is involved in a plot to defraud her.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYzU3NzE4NWMtYzBhMi00Y2QzLWE1MWMtNzBmMmRhNTgyM2QwXkEyXkFqcGdeQXVyNjk1Njg5NTA@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "147",
+    "title": "Portrait of a Lady on Fire",
+    "genre": [
+        "Drama",
+        "History",
+        "Romance"
+    ],
+    "year": 2019,
+    "rating": 8.1,
+    "description": "On an isolated island in Brittany at the end of the eighteenth century, a female painter is obliged to paint a wedding portrait of a young woman.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTQwMjMxMzEwNl5BMl5BanBnXkFtZTgwNjc5OTcxNzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "148",
+    "title": "Anatomy of a Fall",
+    "genre": [
+        "Crime",
+        "Drama",
+        "Mystery"
+    ],
+    "year": 2023,
+    "rating": 7.7,
+    "description": "A woman is suspected of murdering her husband when he is found dead at their secluded chalet.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNzU2NjAwMGItNDkzZC00NmUxLTkzODEtMTgxNzg1YzE0ZjU2XkEyXkFqcGdeQXVyMTE5MDY0MjM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "149",
+    "title": "Network",
+    "genre": [
+        "Drama"
+    ],
+    "year": 1976,
+    "rating": 8.1,
+    "description": "A television network cynically exploits a deranged former anchor's ravings and revelations about the news media for its own profit.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTkwMTQ3NDctYjRiOS00YmI4LWEyZmQtMTY4MTQ4NThjMWFjXkEyXkFqcGdeQXVyNjc1NTYyMjg@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "150",
+    "title": "The Banshees of Inisherin",
+    "genre": [
+        "Comedy",
+        "Drama"
+    ],
+    "year": 2022,
+    "rating": 7.7,
+    "description": "Two lifelong friends find themselves at an impasse when one abruptly ends their relationship, with alarming consequences for both of them.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BM2M3OGQxM2ItYWI1OS00ZDQ5LWE1MjEtMmY5ZDI2NDk4MjJhXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "151",
+    "title": "Ran",
+    "genre": [
+        "Action",
+        "Drama",
+        "War"
+    ],
+    "year": 1985,
+    "rating": 8.2,
+    "description": "In medieval Japan, an aging warlord retires, handing over his empire to his three sons. However, he vastly underestimates how the new-found power will corrupt them and cause them to turn on each other...and him.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNTViNTMxNDQtNDE5ZS00ZTFjLWFmZTMtNGM2NTBlMjgwY2I0XkEyXkFqcGdeQXVyMjUzOTY1NTc@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "152",
+    "title": "Yojimbo",
+    "genre": [
+        "Action",
+        "Drama"
+    ],
+    "year": 1961,
+    "rating": 8.2,
+    "description": "A crafty ronin comes to a town divided by two criminal gangs and decides to play both sides against each other.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNDQ4MzcwMTYtYjJhNS00YTJlLWE4ZmEtZWM2NWNhYzdhMTMzXkEyXkFqcGdeQXVyNjc1NTYyMjg@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "153",
+    "title": "Oppenheimer",
+    "genre": [
+        "Biography",
+        "Drama",
+        "History"
+    ],
+    "year": 2023,
+    "rating": 8.3,
+    "description": "The story of American scientist J. Robert Oppenheimer and his role in the development of the atomic bomb.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMDBmYTZjNjUtN2M1MS00MTQ2LTk2ODgtNzc2M2QyZGE5NTVjXkEyXkFqcGdeQXVyNzAwMjU2MTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "154",
+    "title": "The Intouchables",
+    "genre": [
+        "Biography",
+        "Comedy",
+        "Drama"
+    ],
+    "year": 2011,
+    "rating": 8.5,
+    "description": "After he becomes a quadriplegic from a paragliding accident, an aristocrat hires a young man from the projects to be his caregiver.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTYxNDA3MDQwNl5BMl5BanBnXkFtZTcwNTU4Mzc1Nw@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "155",
+    "title": "All Quiet on the Western Front",
+    "genre": [
+        "Drama",
+        "War"
+    ],
+    "year": 2022,
+    "rating": 7.8,
+    "description": "A young German soldier's terrifying experiences and anguish on the western front during World War I.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOGYzYmI5NDgtNmI4My00MTQ3LWJmNzEtMzY1YTA1ZTVlMGY1XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "156",
+    "title": "Capernaum",
+    "genre": [
+        "Drama"
+    ],
+    "year": 2018,
+    "rating": 8.4,
+    "description": "A 12-year-old boy sues his parents for the misery they have caused him.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjM4MTM4MjU1OV5BMl5BanBnXkFtZTgwNzY1MDIyNzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "157",
+    "title": "A Separation",
+    "genre": [
+        "Drama"
+    ],
+    "year": 2011,
+    "rating": 8.3,
+    "description": "A married couple are faced with a difficult decision - to improve the life of their child by moving to another country or to stay in Iran and look after a deteriorating parent who has Alzheimer's disease.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjMxOTM1OTI3Nl5BMl5BanBnXkFtZTcwNzU4MDQxNw@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "158",
+    "title": "Son of Saul",
+    "genre": [
+        "Drama",
+        "History",
+        "War"
+    ],
+    "year": 2015,
+    "rating": 7.5,
+    "description": "In the horror of 1944 Auschwitz, a prisoner forced to burn the bodies of his own people finds the corpse of a boy he takes for his son, and tries to salvage from the flames a semblance of humanity by giving the body a proper burial.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNzRmNGYwMDctZmYzOS00YjRhLWE3YTUtMWM0NzVlZjZhMjdmXkEyXkFqcGdeQXVyNjc1NTYyMjg@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "159",
+    "title": "Children of Heaven",
+    "genre": [
+        "Drama",
+        "Family"
+    ],
+    "year": 1997,
+    "rating": 8.2,
+    "description": "A child accidentally loses his sister's shoes and what ensues is a long journey for the young boy.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNjQyNjYzMjgtZWIyZC00MDllLTkwMDktMjNhMGM0NDY1NjkwXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "160",
+    "title": "Blood Diamond",
+    "genre": [
+        "Adventure",
+        "Drama",
+        "Thriller"
+    ],
+    "year": 2006,
+    "rating": 8.0,
+    "description": "A fisherman, a smuggler, and a syndicate of people try to impact each other's lives through a series of viciously exploited diamonds.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMDkxYmYxOWItMGYyZC00NzgyLThkMTQtNDkwMTY5NTE3YjZjXkEyXkFqcGdeQXVyMTI4MDU3MDU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "161",
+    "title": "The Revenant",
+    "genre": [
+        "Adventure",
+        "Drama",
+        "Thriller"
+    ],
+    "year": 2015,
+    "rating": 8.0,
+    "description": "A frontiersman on a fur trading expedition in the 1820s fights for survival after being mauled by a bear.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMDE5OWMzM2QtOTU2ZS00NzAyLWI2MDEtOTRlYjIxZGM0ODA2XkEyXkFqcGdeQXVyODE5NzE3OTE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "162",
+    "title": "Manchester by the Sea",
+    "genre": [
+        "Drama"
+    ],
+    "year": 2016,
+    "rating": 7.8,
+    "description": "A depressed uncle is asked to take care of his teenage nephew after the boy's father dies.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTYxMjk0NDg4Ml5BMl5BanBnXkFtZTgwOTM1OTM1OTE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "163",
+    "title": "Moonlight",
+    "genre": [
+        "Drama"
+    ],
+    "year": 2016,
+    "rating": 7.4,
+    "description": "A young African-American man grapples with his identity and sexuality while experiencing the everyday struggles of childhood, adolescence, and burgeoning adulthood.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNzQxNTIyODAxMV5BMl5BanBnXkFtZTgwNzQyMDA3OTE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "164",
+    "title": "The Lives of Others",
+    "genre": [
+        "Drama",
+        "Thriller"
+    ],
+    "year": 2006,
+    "rating": 8.4,
+    "description": "In 1984 East Berlin, an agent of the secret police, conducting surveillance on a writer and his lover, finds himself increasingly absorbed by their lives.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTJiNDEzOWYtMTVjOC00ZjlmLWE0NGMtZmE1OWVmZDQ2OWJhXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "165",
+    "title": "Her",
+    "genre": [
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+    ],
+    "year": 2013,
+    "rating": 8.0,
+    "description": "In a near future, a lonely writer develops an unlikely relationship with an operating system designed to meet his every need.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjA1Nzk0OTM2OF5BMl5BanBnXkFtZTgwNjU2NjEwMDE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "166",
+    "title": "Room",
+    "genre": [
+        "Drama",
+        "Thriller"
+    ],
+    "year": 2015,
+    "rating": 8.1,
+    "description": "After spending years locked in a shed with her son, a young woman must rebuild their lives after escaping their captor.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjE4NzgzNzEwMl5BMl5BanBnXkFtZTgwMjMzMzY2NjE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "167",
+    "title": "Ex Machina",
+    "genre": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+    ],
+    "year": 2014,
+    "rating": 7.7,
+    "description": "A young programmer is selected to participate in a ground-breaking experiment in synthetic intelligence by evaluating the human qualities of a highly advanced humanoid A.I.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTUxNzc0OTIxMV5BMl5BanBnXkFtZTgwNDI3NzU2NDE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "168",
+    "title": "The Farewell",
+    "genre": [
+        "Comedy",
+        "Drama"
+    ],
+    "year": 2019,
+    "rating": 7.5,
+    "description": "A Chinese-born American woman returns to China under the guise of a fake wedding to stealthily say goodbye to her beloved grandmother, who has been diagnosed with terminal cancer.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNjZkNTlkMjktMmM4NC00MDY3LWI1OWUtN2NjZmRiNzlhMDA4XkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "169",
+    "title": "Never Let Me Go",
+    "genre": [
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+    ],
+    "year": 2010,
+    "rating": 7.1,
+    "description": "The lives of three friends, from their early school days into young adulthood, when the reality of the world they live in comes knocking.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjA0MDkzMTMxNF5BMl5BanBnXkFtZTcwNDU4NTIzNA@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "170",
+    "title": "Arrival",
+    "genre": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+    ],
+    "year": 2016,
+    "rating": 7.9,
+    "description": "A linguist works with the military to communicate with alien lifeforms after twelve mysterious spacecraft appear around the world.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTExMzU0ODcxNDheQTJeQWpwZ15BbWU4MDE1OTI4MzAy._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "171",
+    "title": "Bridge of Spies",
+    "genre": [
+        "Biography",
+        "Drama",
+        "History"
+    ],
+    "year": 2015,
+    "rating": 7.6,
+    "description": "During the Cold War, an American lawyer is recruited to defend an arrested Soviet spy in court, and then help the CIA facilitate an exchange of the spy for the Soviet captured American U2 spy plane pilot.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjIxNDA3MDkxMl5BMl5BanBnXkFtZTgwMTM5NTE3NjE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "172",
+    "title": "Hacksaw Ridge",
+    "genre": [
+        "Biography",
+        "Drama",
+        "History"
+    ],
+    "year": 2016,
+    "rating": 8.1,
+    "description": "WWII American Army Medic Desmond T. Doss, who served during the Battle of Okinawa, refuses to kill people and becomes the first man in American history to receive the Medal of Honor without firing a shot.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjQ1NjM3MTUxNV5BMl5BanBnXkFtZTgwMDc5MTY5OTE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "173",
+    "title": "Hidden Figures",
+    "genre": [
+        "Biography",
+        "Drama",
+        "History"
+    ],
+    "year": 2016,
+    "rating": 7.8,
+    "description": "The story of a team of female African-American mathematicians who served a vital role in NASA during the early years of the U.S. space program.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYzBjMjY1OGMtNTMzZS00YTY2LWI3OWQtNThmNDBhOGViMGM1XkEyXkFqcGdeQXVyNTU1NTcwOTk@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "174",
+    "title": "The Imitation Game",
+    "genre": [
+        "Biography",
+        "Drama",
+        "Thriller"
+    ],
+    "year": 2014,
+    "rating": 8.0,
+    "description": "During World War II, the English mathematical genius Alan Turing tries to crack the German Enigma code with help from fellow mathematicians.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNjI3NjY1Mjg2MV5BMl5BanBnXkFtZTgwMzk5MDQ3MjE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "175",
+    "title": "Logan",
+    "genre": [
+        "Action",
+        "Drama",
+        "Sci-Fi"
+    ],
+    "year": 2017,
+    "rating": 8.1,
+    "description": "In a future where mutants are nearly extinct, an elderly and weary Logan leads a quiet life. But when Laura, a mutant child pursued by scientists, comes to him for help, he must get her to safety.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYzc5MTU4N2EtYTkyMi00NjdhLTg3NWEtMDI4ZDgxNjc4ZTk2XkEyXkFqcGdeQXVyNjc1NTYyMjg@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "176",
+    "title": "Moonrise Kingdom",
+    "genre": [
+        "Adventure",
+        "Comedy",
+        "Drama"
+    ],
+    "year": 2012,
+    "rating": 7.6,
+    "description": "A pair of young lovers flee their New England town, which causes a local search party to fan out to find them.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjE3MTMxNDkxMV5BMl5BanBnXkFtZTcwODEzNjgwOA@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "177",
+    "title": "The Wind Rises",
+    "genre": [
+        "Animation",
+        "Biography",
+        "Drama"
+    ],
+    "year": 2013,
+    "rating": 7.8,
+    "description": "A look at the life of Jiro Horikoshi, the man who designed Japanese fighter planes during World War II.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYTBkZjViZjQtNmYxYS00ZmM3LWIwZDQtNTU2MTFmNDM0M2E0XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "178",
+    "title": "My Neighbor Totoro",
+    "genre": [
+        "Animation",
+        "Family",
+        "Fantasy"
+    ],
+    "year": 1988,
+    "rating": 8.2,
+    "description": "When two girls move to the country to be near their ailing mother, they have adventures with the wondrous forest spirits who live nearby.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYzJjMTI3ZTAtNjRkMi00MzJiLThhNTQtNTAzMjRjOWM0ZTczXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "179",
+    "title": "Nausicaä of the Valley of the Wind",
+    "genre": [
+        "Animation",
+        "Adventure",
+        "Drama"
+    ],
+    "year": 1984,
+    "rating": 8.1,
+    "description": "Warrior and pacifist Princess Nausicaä desperately struggles to prevent two warring nations from destroying themselves and their dying planet.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNjcwOGEzZDktMjJkMy00ZDkxLWFjMjMtMWE2OWNmZWQ1MDc5XkEyXkFqcGdeQXVyODEzNjM5OTQ@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "180",
+    "title": "Howl's Moving Castle",
+    "genre": [
+        "Animation",
+        "Adventure",
+        "Family"
+    ],
+    "year": 2004,
+    "rating": 8.2,
+    "description": "When an unconfident young woman is cursed with an old body by a spiteful witch, her only chance of breaking the spell lies with a self-indulgent yet insecure young wizard and his castle.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNmM4YTFmMjQtZWI1Yy00ZjQ2LTkzMGQtNWE1MDlhMzI3ODFlXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "181",
+    "title": "Castle in the Sky",
+    "genre": [
+        "Animation",
+        "Adventure",
+        "Family"
+    ],
+    "year": 1986,
+    "rating": 8.1,
+    "description": "A young boy and girl must use a magic crystal to stop a group of pirates, the army, and a secret agent from taking a girl to the sky castle Laputa.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNjI5OTFmY2MtMGE3NC00ZGYxLThlYmEtMzYzOTY3ZmY2MWEwXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "182",
+    "title": "Kiki's Delivery Service",
+    "genre": [
+        "Animation",
+        "Adventure",
+        "Family"
+    ],
+    "year": 1989,
+    "rating": 7.9,
+    "description": "A young witch, on her mandatory year of independent life, finds enchanting and difficult times in a new city.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYzg2NjNkZGYtYmRhNi00OWZiLWFiYjQtYzA2MzVlZGVhMDllXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "183",
+    "title": "Porco Rosso",
+    "genre": [
+        "Animation",
+        "Action",
+        "Adventure"
+    ],
+    "year": 1992,
+    "rating": 7.8,
+    "description": "In 1930s Italy, a veteran World War I pilot is cursed to look like an anthropomorphic pig.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMGViNGYtMjAtNzAxZi00NTA0LTllYjgtNDEzYjZiMWM4MGRmXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "184",
+    "title": "The Secret World of Arrietty",
+    "genre": [
+        "Animation",
+        "Adventure",
+        "Drama"
+    ],
+    "year": 2010,
+    "rating": 7.5,
+    "description": "The Clock family are four-inch-tall people who live anonymously in another family's residence, borrowing simple items to make their home.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNzE5ODk2MjE4MF5BMl5BanBnXkFtZTcwODcwNjk3OA@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "185",
+    "title": "Wolf Children",
+    "genre": [
+        "Animation",
+        "Drama",
+        "Family"
+    ],
+    "year": 2012,
+    "rating": 8.1,
+    "description": "After her werewolf lover unexpectedly dies in an accident, a young woman must find a way to raise the half-human, half-wolf children she has given birth to.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjI5NzgxMjcwMF5BMl5BanBnXkFtZTcwMTQ1MDgxOQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "186",
+    "title": "5 Centimeters per Second",
+    "genre": [
+        "Animation",
+        "Drama",
+        "Romance"
+    ],
+    "year": 2007,
+    "rating": 7.7,
+    "description": "Told in three interconnected segments, we follow a young man named Takaki through his life as cruel winters of time and distance slowly isolate him from those he loves.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZDZiNzliMWEtMDIxZC00ZTQ5LWJhNjEtMTkwYzZlMDE0Y2U4XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "187",
+    "title": "Your Name",
+    "genre": [
+        "Animation",
+        "Drama",
+        "Fantasy"
+    ],
+    "year": 2016,
+    "rating": 8.4,
+    "description": "Two teenagers share a profound, magical connection upon discovering they are swapping bodies. Things manage to become even more complicated when the boy and girl decide to meet in person.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNGYyNmI3M2YtNzYzZS00OTViLTkxYjAtZDgyMDMxZGM5Y2E4XkEyXkFqcGdeQXVyMTA4NjE0NjEy._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "188",
+    "title": "Weathering with You",
+    "genre": [
+        "Animation",
+        "Drama",
+        "Fantasy"
+    ],
+    "year": 2019,
+    "rating": 7.5,
+    "description": "A high-school boy who has run away to Tokyo befriends a girl who appears to be able to manipulate the weather.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNmZiODdjOGItYzdlNS00MDUwLWJmNjItMTEyMTZlOWM4Y2IwXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "189",
+    "title": "Akira",
+    "genre": [
+        "Animation",
+        "Action",
+        "Sci-Fi"
+    ],
+    "year": 1988,
+    "rating": 8.0,
+    "description": "A secret military project endangers Neo-Tokyo when it turns a biker gang member into a rampaging psychic psychopath who can only be stopped by two teenagers and a group of psychics.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BM2ZiZTk1ODgtMTZkNS00NTYxLWb3ZDYtZGZjMTlhODZiNjZlXkEyXkFqcGdeQXVyMTE2MzA3MDM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "190",
+    "title": "Ghost in the Shell",
+    "genre": [
+        "Animation",
+        "Action",
+        "Crime"
+    ],
+    "year": 1995,
+    "rating": 7.9,
+    "description": "A cyborg policewoman and her partner hunt a mysterious and powerful hacker called the Puppet Master.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNGMwYjkwYjctYmQzOS00YmIyLWIzYjQtMDg2OWQ3NjFhNjJiXkEyXkFqcGdeQXVyMzM4MjM0Nzg@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "191",
+    "title": "Evangelion: 3.0+1.0 Thrice Upon a Time",
+    "genre": [
+        "Animation",
+        "Action",
+        "Drama"
+    ],
+    "year": 2021,
+    "rating": 8.2,
+    "description": "Shinji Ikari and friends fight to get humanity back.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZWFlNzY3NWItNzM1Yy00NjY1LWI1YWUtN2Q5NzhhMTVmNmU4XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "192",
+    "title": "Millennium Actress",
+    "genre": [
+        "Animation",
+        "Drama",
+        "Mystery"
+    ],
+    "year": 2001,
+    "rating": 8.1,
+    "description": "A documentary filmmaker and his cameraman interview a famous and long-retired actress.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTYzMTAxOTgtYTRlOC00MDM0LWFiNzMtYjY2Y2NhMTk3NjVlXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "193",
+    "title": "Perfect Blue",
+    "genre": [
+        "Animation",
+        "Mystery",
+        "Thriller"
+    ],
+    "year": 1997,
+    "rating": 8.0,
+    "description": "A retired pop singer turned actress' sense of reality is shaken when she is stalked by an obsessed fan and seemingly a ghost of her past.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTM3ZTNkMmItNGI4Mi00OTNiLWE5YzgtNzliMTBiOTFkMzQzXkEyXkFqcGdeQXVyMTA3MDk2NDg@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "194",
+    "title": "Paprika",
+    "genre": [
+        "Animation",
+        "Fantasy",
+        "Mystery"
+    ],
+    "year": 2006,
+    "rating": 7.7,
+    "description": "When a machine that allows therapists to enter their patients' dreams is stolen, all hell breaks loose. Only a young female therapist, Paprika, can stop it.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BODkwMTgxNjA2NF5BMl5BanBnXkFtZTcwMDQ0MDYzMQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "195",
+    "title": "Whisper of the Heart",
+    "genre": [
+        "Animation",
+        "Drama",
+        "Family"
+    ],
+    "year": 1995,
+    "rating": 8.0,
+    "description": "A love story about a young girl who reads a lot and writes poetry, and a boy who's working hard to become a violin maker in Italy.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZDBhNmE1OTItNGMwZC00MjNkLTgxZTctMGZiNzg4NTAyYzAyXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "196",
+    "title": "Only Yesterday",
+    "genre": [
+        "Animation",
+        "Drama",
+        "Romance"
+    ],
+    "year": 1991,
+    "rating": 8.1,
+    "description": "A 27-year-old unmarried woman leaves the city to work in the countryside and reconnects with her inner child.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNTFlYTkxNTMtOTU3Mi00OTJmLTkxNGItOWUyMGJiNTRkMGFiXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "197",
+    "title": "The Tale of Princess Kaguya",
+    "genre": [
+        "Animation",
+        "Drama",
+        "Fantasy"
+    ],
+    "year": 2013,
+    "rating": 8.1,
+    "description": "Found inside a shining stalk of bamboo by an old bamboo cutter and his wife, a tiny girl grows rapidly into an exquisite young lady.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNDFkNTM2ZWMtNzM1Zi00YWJjLWE2YTItNDNhMjZlMmE5ZWIyXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "198",
+    "title": "When Marnie Was There",
+    "genre": [
+        "Animation",
+        "Drama",
+        "Mystery"
+    ],
+    "year": 2014,
+    "rating": 7.7,
+    "description": "In a small town in Hokkaido, introverted and reclusive Anna meets and befriends the mysterious Marnie who lives in an old mansion.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNTMzMWYwNzgtYmY0Zi00YTBiLTg3MmEtNzMzYmUxNzFlNjM4XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "199",
+    "title": "Lupin III: The Castle of Cagliostro",
+    "genre": [
+        "Animation",
+        "Action",
+        "Adventure"
+    ],
+    "year": 1979,
+    "rating": 7.9,
+    "description": "Lupin III is a daring thief who investigates a counterfeiting operation and battles an evil count.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNjA4MDY5NTMxNl5BMl5BanBnXkFtZTcwNjMwODQyMQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "200",
+    "title": "Pom Poko",
+    "genre": [
+        "Animation",
+        "Comedy",
+        "Drama"
+    ],
+    "year": 1994,
+    "rating": 7.3,
+    "description": "Japanese raccoons attempt to use their magical powers to prevent their forest from being taken over by residential developers.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMzgxM2E0NzctNjZkMy00YjQxLWJiZjAtNzI4MDU4MTc5MWFlXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "201",
+    "title": "Black Swan",
+    "genre": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+    ],
+    "year": 2010,
+    "rating": 8.0,
+    "description": "A committed dancer struggles to maintain her sanity after winning the lead role in a production of Tchaikovsky's Swan Lake.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNzY2NzI4OTE5MF5BMl5BanBnXkFtZTcwMjMyNDY2Mw@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "202",
+    "title": "The Social Network",
+    "genre": [
+        "Biography",
+        "Drama"
+    ],
+    "year": 2010,
+    "rating": 7.8,
+    "description": "As Harvard student Mark Zuckerberg creates the social networking site that would become known as Facebook, he is sued by the twins who claimed he stole their idea and his co-founder who was later squeezed out of the business.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOGUyZDUxZjEtMmIzMC00MzlmLTg4MGItZWJmMzBhZjE0Mjc1XkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "203",
+    "title": "Nightcrawler",
+    "genre": [
+        "Crime",
+        "Drama",
+        "Thriller"
+    ],
+    "year": 2014,
+    "rating": 7.9,
+    "description": "When Louis Bloom, a con man desperate for work, muscles into the world of L.A. crime journalism, he blurs the line between observer and participant to become the star of his own story.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjM5OTQ1MTY5Nl5BMl5BanBnXkFtZTgwODE4NjM3MjE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "204",
+    "title": "True Grit",
+    "genre": [
+        "Adventure",
+        "Drama",
+        "Western"
+    ],
+    "year": 2010,
+    "rating": 7.6,
+    "description": "A stubborn teenager enlists the help of a tough U.S. Marshal to track down her father's murderer.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjIxNDczOTI4MV5BMl5BanBnXkFtZTcwMTk2ODE4NA@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "205",
+    "title": "A Prophet",
+    "genre": [
+        "Crime",
+        "Drama",
+        "Thriller"
+    ],
+    "year": 2009,
+    "rating": 7.9,
+    "description": "A young Arab man is sent to a French prison where he becomes a mafia kingpin.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjA3MjIzMzA0OF5BMl5BanBnXkFtZTcwNzc4MTY3Mg@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "206",
+    "title": "Drive",
+    "genre": [
+        "Crime",
+        "Drama"
+    ],
+    "year": 2011,
+    "rating": 7.8,
+    "description": "A mysterious Hollywood stuntman, mechanic, and getaway driver finds himself in danger when he helps out his neighbor.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZTYzNDliODktOGM4OS00OGVmLTgxMmMtOGI5ZjhlMzQyNzQwXkEyXkFqcGdeQXVyNDk3NzU2MTQ@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "207",
+    "title": "Shame",
+    "genre": [
+        "Drama"
+    ],
+    "year": 2011,
+    "rating": 7.2,
+    "description": "In New York City, a thirtysomething man addicted to sex attempts to recover after his sister arrives for an indefinite stay.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjI2MDkzNDk2OV5BMl5BanBnXkFtZTcwNDc0NDQwNw@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "208",
+    "title": "Winter's Bone",
+    "genre": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+    ],
+    "year": 2010,
+    "rating": 7.2,
+    "description": "An unflinching Ozark Mountain girl hacks through dangerous social terrain as she hunts down her drug-dealing father while trying to keep her family intact.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNDgyMDYxMDc0NF5BMl5BanBnXkFtZTcwOTc3MDcxNA@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "209",
+    "title": "The Father",
+    "genre": [
+        "Drama",
+        "Mystery"
+    ],
+    "year": 2020,
+    "rating": 8.3,
+    "description": "A man refuses all assistance from his daughter as he ages. As he tries to make sense of his changing circumstances, he begins to doubt his loved ones, his own mind and even the fabric of his reality.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZGQyM2ZiYjQtNTZiOS00MDViLWI0YTMtOTA4YzhlMzA1MDNlXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "210",
+    "title": "Sound of Metal",
+    "genre": [
+        "Drama",
+        "Music"
+    ],
+    "year": 2019,
+    "rating": 7.8,
+    "description": "A heavy-metal drummer's life is thrown into freefall when he begins to lose his hearing.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNTAyMTkzMzI0NV5BMl5BanBnXkFtZTgwMTY5NTc3NzI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "211",
+    "title": "Promising Young Woman",
+    "genre": [
+        "Crime",
+        "Drama",
+        "Thriller"
+    ],
+    "year": 2020,
+    "rating": 7.5,
+    "description": "A young woman, traumatized by a tragic event in her past, seeks out vengeance against those who crossed her path.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNzdjYThhZTItMTQ4Zi00NTJlLWIzNmMtNzM4Y2Q5M2U0MzY1XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "212",
+    "title": "Judas and the Black Messiah",
+    "genre": [
+        "Biography",
+        "Crime",
+        "Drama"
+    ],
+    "year": 2021,
+    "rating": 7.5,
+    "description": "The story of Fred Hampton, Chairman of the Illinois Black Panther Party, and his fateful betrayal by FBI informant William O'Neal.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZmI2MDgzNjMtZmE0YS00YWJlLTk0MjYtZmEzMzI3NWFjNjE1XkEyXkFqcGdeQXVyODk4OTc3MTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "213",
+    "title": "Nomadland",
+    "genre": [
+        "Drama"
+    ],
+    "year": 2020,
+    "rating": 7.3,
+    "description": "A woman in her sixties, after losing everything in the Great Recession, embarks on a journey through the American West, living as a van-dwelling modern-day nomad.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOGZlNjNjMzYtMmNkZC00OTJkLTkzM2ItNzYwMzIxMzg1MmQyXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "214",
+    "title": "Minari",
+    "genre": [
+        "Drama"
+    ],
+    "year": 2020,
+    "rating": 7.5,
+    "description": "A Korean family starts a farm in 1980s Arkansas.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYjc0MTMyNjYtNzc3MS00MmQ2LThlOWEtNDA1ZTEwZDBlMjc2XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "215",
+    "title": "Ma Rainey's Black Bottom",
+    "genre": [
+        "Drama",
+        "Music"
+    ],
+    "year": 2020,
+    "rating": 7.4,
+    "description": "Tensions and temperatures rise over the course of an afternoon recording session in 1920s Chicago as the legendary blues singer Ma Rainey clashes with her band, producers and manager.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYTg0MTIwNDAtNTE4YS00MDRmLTg1YTAtYTQ1OTUzNDdlYWRkXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "216",
+    "title": "The Trial of the Chicago 7",
+    "genre": [
+        "Drama",
+        "History",
+        "Thriller"
+    ],
+    "year": 2020,
+    "rating": 7.8,
+    "description": "The story of 7 people on trial stemming from various charges surrounding the uprising at the 1968 Democratic National Convention in Chicago, Illinois.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYjNhMWMxNjMtY2E1YS00NDY0LTlhMGYtNmRhM2MxNDI4MTk3XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "217",
+    "title": "Borat",
+    "genre": [
+        "Comedy"
+    ],
+    "year": 2006,
+    "rating": 7.3,
+    "description": "Kazakhstani TV talking head Borat is dispatched to the United States to report on the greatest country in the world. With a documentary crew in tow, Borat becomes more interested in locating and marrying Pamela Anderson.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTk0MTQ3NDk1Nl5BMl5BanBnXkFtZTcwOTk0Mjk4MQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "218",
+    "title": "The Shape of Water",
+    "genre": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+    ],
+    "year": 2017,
+    "rating": 7.3,
+    "description": "At a top secret research facility in the 1960s, a lonely janitor forms a unique relationship with an amphibious creature that is being held in captivity.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNGNiNWQ3ZDItNzZhMS00MGE5LTk5NzktODA4YWJhZTFiNzEzXkEyXkFqcGdeQXVyMjYwNDA2MDE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "219",
+    "title": "Moonfall",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+    ],
+    "year": 2022,
+    "rating": 5.0,
+    "description": "A mysterious force knocks the moon from its orbit around Earth and sends it hurtling on a collision course with life as we know it.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjI0MDU4NjM2NF5BMl5BanBnXkFtZTgwNTgzMDE0NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "220",
+    "title": "The Irishman",
+    "genre": [
+        "Biography",
+        "Crime",
+        "Drama"
+    ],
+    "year": 2019,
+    "rating": 7.8,
+    "description": "An aging hitman recalls his time with the mob and his involvement with the killing of Jimmy Hoffa as seen through the eyes of their common lawyer.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMGYzNjdkMjQtNGExYy00MGI2LThkOWMtYjQzZTVjZGI5MTcwXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "221",
+    "title": "Once Upon a Time in Hollywood",
+    "genre": [
+        "Comedy",
+        "Drama"
+    ],
+    "year": 2019,
+    "rating": 7.6,
+    "description": "A faded television actor and his stunt double strive to achieve fame and success in the final years of Hollywood's Golden Age in 1969 Los Angeles.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTg4ZTNkZmUtNzNlZi00YmZmLWIyYTYtZjM3MDZlOWQwMTBlXkEyXkFqcGdeQXVyNjg2NjQwMDQ@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "222",
+    "title": "Marriage Story",
+    "genre": [
+        "Drama",
+        "Romance"
+    ],
+    "year": 2019,
+    "rating": 7.9,
+    "description": "A stage director and his actor wife struggle through a gruelling, coast-to-coast divorce that pushes them to their personal extremes.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZTdjMTFiYjAtYWNiNS00ZTlkLWFmYjEtOWFiNjE0MjVhMDE4XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "223",
+    "title": "Knives Out",
+    "genre": [
+        "Comedy",
+        "Crime",
+        "Drama"
+    ],
+    "year": 2019,
+    "rating": 7.9,
+    "description": "A detective investigates the death of a patriarch of an eccentric, combative family.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMGUwZjliMTAtNzAxZi00MWNiLWE2NzgtZGUxMGQxZjhhNDRiXkEyXkFqcGdeQXVyNjU1NzU3MDk@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "224",
+    "title": "Little Women",
+    "genre": [
+        "Drama",
+        "Romance"
+    ],
+    "year": 2019,
+    "rating": 7.8,
+    "description": "Jo March reflects back and forth on her life, telling the beloved story of the March sisters - four young women each determined to live life on their own terms.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BY2QzYTQyYzItMDEwYS00NTdlLWIyNTEtMDJlOWYyZDg4YzU3XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "225",
+    "title": "Jojo Rabbit",
+    "genre": [
+        "Comedy",
+        "Drama",
+        "War"
+    ],
+    "year": 2019,
+    "rating": 7.9,
+    "description": "A World War II satire that follows a lonely German boy whose world view is turned upside down when he discovers his single mother is hiding a young Jewish girl in their attic. Aided only by his idiotic imaginary friend, Adolf Hitler, Jojo must confront his blind nationalism.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BN2VkZjgzNzItZThlZS00YzJiLWJkNTktMGYwMTE4YzBmNGNhXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "226",
+    "title": "Ford v Ferrari",
+    "genre": [
+        "Action",
+        "Biography",
+        "Drama"
+    ],
+    "year": 2019,
+    "rating": 8.1,
+    "description": "American car designer Carroll Shelby and driver Ken Miles battle corporate interference, the laws of physics and their own personal demons to build a revolutionary race car for Ford and challenge Ferrari at the 24 Hours of Le Mans in 1966.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYzU1ZjNhMzUtMDlhYi00YzFhLThkN2MtYTY3ZjMwMjMzMzgzXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "227",
+    "title": "1917",
+    "genre": [
+        "Drama",
+        "Thriller",
+        "War"
+    ],
+    "year": 2019,
+    "rating": 8.3,
+    "description": "April 6th, 1917. As a regiment assembles to wage war deep in enemy territory, two soldiers are assigned to race against time and deliver a message that will stop 1,600 men from walking straight into a deadly trap.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTdmNTFjNDEtNzg0My00ZjkxLTg1ZDAtZTdkMDc2ZmFiNWQ1XkEyXkFqcGdeQXVyNTAzNzgwNTg@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "228",
+    "title": "Joker",
+    "genre": [
+        "Crime",
+        "Drama",
+        "Thriller"
+    ],
+    "year": 2019,
+    "rating": 8.4,
+    "description": "In Gotham City, mentally troubled comedian Arthur Fleck is disregarded and mistreated by society. He then embarks on a downward spiral of revolution and bloody crime.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNGVjNWI4ZGUtNzE0MS00YTJmLWE0ZDctN2ZiYTk2YmI3NTYyXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "229",
+    "title": "Hereditary",
+    "genre": [
+        "Drama",
+        "Horror",
+        "Mystery"
+    ],
+    "year": 2018,
+    "rating": 7.3,
+    "description": "A grieving family is haunted by tragic and disturbing occurrences after the death of their secretive grandmother.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTU5MDg3OGItZWQ1Ny00ZGVmLTg2YTUtMzBkY2UxNWNmOTliXkEyXkFqcGdeQXVyNTc4MjczMTM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "230",
+    "title": "Midsommar",
+    "genre": [
+        "Drama",
+        "Horror",
+        "Mystery"
+    ],
+    "year": 2019,
+    "rating": 7.1,
+    "description": "A couple travels to Northern Europe to visit a rural hometown's fabled Swedish midsummer festival. What begins as an idyllic retreat quickly devolves into an increasingly violent and bizarre competition at the hands of a pagan cult.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTkyMzYxMTc2NV5BMl5BanBnXkFtZTgwMDg0ODE0NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "231",
+    "title": "The Lighthouse",
+    "genre": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+    ],
+    "year": 2019,
+    "rating": 7.5,
+    "description": "Two lighthouse keepers try to maintain their sanity while living on a remote and mysterious New England island in the 1890s.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZjVjOGJlYjQtMGNiZC00MWFmLTgwZGItOWZiM2VkZjJiN2ZlXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "232",
+    "title": "Get Out",
+    "genre": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+    ],
+    "year": 2017,
+    "rating": 7.7,
+    "description": "A young African-American visits his white girlfriend's parents for the weekend, where his simmering uneasiness about their reception of him eventually reaches a boiling point.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjUxMDQwNjcyMl5BMl5BanBnXkFtZTgwNzcwMzc1MTI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "233",
+    "title": "Us",
+    "genre": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+    ],
+    "year": 2019,
+    "rating": 6.8,
+    "description": "A family's serene beach vacation turns to chaos when their doppelgängers appear and begin to terrorize them.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZTliNWJhM2YtNDc1MC00YTk1LWE1OTEtMDY4OTc3MDdiZmE2XkEyXkFqcGdeQXVyMzY0MTE3NzU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "234",
+    "title": "A Quiet Place",
+    "genre": [
+        "Drama",
+        "Horror",
+        "Sci-Fi"
+    ],
+    "year": 2018,
+    "rating": 7.5,
+    "description": "In a post-apocalyptic world, a family is forced to live in near silence while hiding from monsters with an acute sense of hearing.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjI0MDMzNTQ0M15BMl5BanBnXkFtZTgwMTM5NTgzNjM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "235",
+    "title": "It Chapter Two",
+    "genre": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+    ],
+    "year": 2019,
+    "rating": 6.5,
+    "description": "Twenty-seven years after their first encounter with the terrifying Pennywise, the Losers Club have grown up and moved away, until a devastating phone call brings them back.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYjg1YWY2YWMtNDFhNS00NzYxLTk0YTMtYzRmMzA2MDNhNTEwXkEyXkFqcGdeQXVyMzY0MTE3NzU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "236",
+    "title": "Doctor Sleep",
+    "genre": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+    ],
+    "year": 2019,
+    "rating": 7.3,
+    "description": "Years following the events of The Shining, a now-adult Dan Torrance must protect a young girl with similar powers from a cult known as The True Knot, who prey on children with powers to remain immortal.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYjBiYTRmZDUtMGNlOS00MTY5LTk0NTMtYWRiNzk3MTcxMDdlXkEyXkFqcGdeQXVyMzY0MTE3NzU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "237",
+    "title": "Ready or Not",
+    "genre": [
+        "Comedy",
+        "Horror",
+        "Mystery"
+    ],
+    "year": 2019,
+    "rating": 6.8,
+    "description": "A bride's wedding night takes a sinister turn when her eccentric new in-laws force her to take part in a terrifying game.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BM2IyNDliMWEtNzNlYi00NjE2LWJlNTQtMjk1OGFkZWJjZDdmXkEyXkFqcGdeQXVyMzY0MTE3NzU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "238",
+    "title": "Uncut Gems",
+    "genre": [
+        "Crime",
+        "Drama",
+        "Thriller"
+    ],
+    "year": 2019,
+    "rating": 7.4,
+    "description": "A charismatic New York City jeweler always on the lookout for the next big score makes a series of high-stakes bets that could lead to the windfall of a lifetime. Howard must perform a precarious high-wire act, balancing business, family, and dangerous new enemies.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTU0OTE4MDk4MV5BMl5BanBnXkFtZTgwNjUyNzU3NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "239",
+    "title": "Parasite",
+    "genre": [
+        "Comedy",
+        "Drama",
+        "Thriller"
+    ],
+    "year": 2019,
+    "rating": 8.5,
+    "description": "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYWZjMjk3ZTItODQ2ZC00NTY5LWE0ZDYtZTI3MjcwN2Q5NTVkXkEyXkFqcGdeQXVyODk4OTc3MTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "240",
+    "title": "Portrait of a Lady on Fire",
+    "genre": [
+        "Drama",
+        "History",
+        "Romance"
+    ],
+    "year": 2019,
+    "rating": 8.1,
+    "description": "On an isolated island in Brittany at the end of the eighteenth century, a female painter is obliged to paint a wedding portrait of a young woman.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTQwMjMxMzEwNl5BMl5BanBnXkFtZTgwNjc5OTcxNzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "241",
+    "title": "Pain and Glory",
+    "genre": [
+        "Drama"
+    ],
+    "year": 2019,
+    "rating": 7.6,
+    "description": "A film director reflects on the choices he's made in life as past and present come crashing down around him.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BM2U2ZmRhYWMtZGRkMy00OTJiLWE1MDAtZTQ1MTUyMmU5ODI0XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "242",
+    "title": "The Two Popes",
+    "genre": [
+        "Biography",
+        "Drama",
+        "History"
+    ],
+    "year": 2019,
+    "rating": 7.6,
+    "description": "Behind Vatican walls, the conservative Pope Benedict XVI and the liberal future Pope Francis must find common ground to forge a new path for the Catholic Church.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNzMyOTAxMzU4M15BMl5BanBnXkFtZTgwNjc4MDcyNzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "243",
+    "title": "Klaus",
+    "genre": [
+        "Animation",
+        "Comedy",
+        "Drama"
+    ],
+    "year": 2019,
+    "rating": 8.1,
+    "description": "A selfish postman and a reclusive toymaker form an unlikely friendship, delivering joy to a cold, dark town.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMWZiNjE2OWItMTkwNy00ZWQzLWI3NWEtMjI5N2RlYjVkMDA1XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "244",
+    "title": "Ford v Ferrari",
+    "genre": [
+        "Action",
+        "Biography",
+        "Drama"
+    ],
+    "year": 2019,
+    "rating": 8.1,
+    "description": "American car designer Carroll Shelby and driver Ken Miles battle corporate interference, the laws of physics and their own personal demons to build a revolutionary race car for Ford.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYzU1ZjNhMzUtMDlhYi00YzFhLThkN2MtYTY3ZjMwMjMzMzgzXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "245",
+    "title": "Frozen II",
+    "genre": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+    ],
+    "year": 2019,
+    "rating": 6.8,
+    "description": "Anna, Elsa, Kristoff, Olaf and Sven leave Arendelle to travel to an ancient, autumn-bound forest of an enchanted land.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjA0YjYyZGMtN2U0Ni00YmY4LWFkZjItMzA2ODYxZjYzMzI3XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "246",
+    "title": "Aladdin",
+    "genre": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+    ],
+    "year": 1992,
+    "rating": 8.0,
+    "description": "A kind-hearted street urchin and a power-hungry Grand Vizier vie for a magic lamp that has the power to make their deepest wishes come true.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BY2E1YjE0ZWYtYjI5YS00ZGUzLTkzM2ItY2QzNWM0ZTY2MTEzXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "247",
+    "title": "Beauty and the Beast",
+    "genre": [
+        "Animation",
+        "Family",
+        "Fantasy"
+    ],
+    "year": 1991,
+    "rating": 8.0,
+    "description": "A prince cursed to spend his days as a hideous monster sets out to regain his humanity by earning a young woman's love.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTQ3NjM1MDMwMV5BMl5BanBnXkFtZTcwOTE0NDYzNA@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "248",
+    "title": "Mulan",
+    "genre": [
+        "Animation",
+        "Action",
+        "Adventure"
+    ],
+    "year": 1998,
+    "rating": 7.6,
+    "description": "To save her ailing father from serving in the Imperial Army, a young woman secretly enlists in his place and becomes one of China's greatest heroines in the process.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTkxMjMzNzM0Nl5BMl5BanBnXkFtZTcwMTU5ODQzNA@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "249",
+    "title": "Tarzan",
+    "genre": [
+        "Animation",
+        "Action",
+        "Adventure"
+    ],
+    "year": 1999,
+    "rating": 7.2,
+    "description": "A man raised by gorillas must decide where he really belongs when he discovers he is actually human.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYWQxMjFmYzQtNjA3ZC00MTQ3LThjMjMtODM3ZjFkNjdiMWZlXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "250",
+    "title": "The Hunchback of Notre Dame",
+    "genre": [
+        "Animation",
+        "Drama",
+        "Family"
+    ],
+    "year": 1996,
+    "rating": 6.9,
+    "description": "The hunchbacked bell ringer of Notre Dame Cathedral befriends a beautiful Gypsy girl, Esmeralda, who is being persecuted by the corrupt judge Frollo.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjIxMjU2NjQxNl5BMl5BanBnXkFtZTcwMzIyMjcyNA@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "251",
+    "title": "Encanto",
+    "genre": [
+        "Animation",
+        "Comedy",
+        "Family"
+    ],
+    "year": 2021,
+    "rating": 7.3,
+    "description": "A young Colombian girl has to face the frustration of being the only member of her family without magical powers.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNjE4MDY5NTAtNGYyNS00YTJmLWE0ZDctN2ZiYTk2YmI3NTYyXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "252",
+    "title": "Soul",
+    "genre": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+    ],
+    "year": 2020,
+    "rating": 8.0,
+    "description": "A musician who has lost his passion for music is transported out of his body and must find his way back with the help of an infant soul learning about herself.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYjYzOGE1MjUtODgyMy00ZDAxLWI2YTItMTM4YzE2OGJhZGM2XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "253",
+    "title": "Onward",
+    "genre": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+    ],
+    "year": 2020,
+    "rating": 7.4,
+    "description": "Two elf brothers embark on a quest to bring their father back for one day.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZWFlYmY2MGItZjVkYy00MGExLTk0NTgtNjZhMTBpNGZhNjM2XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "254",
+    "title": "Luca",
+    "genre": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+    ],
+    "year": 2021,
+    "rating": 7.4,
+    "description": "On the Italian Riviera, an unlikely but strong friendship grows between a human boy and a sea monster disguised as a human.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZjZhZGVlYWQtMTNiYS00NmZlLWJmNjMtNjQzNGVlMTIyZTk1XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "255",
+    "title": "Turning Red",
+    "genre": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+    ],
+    "year": 2022,
+    "rating": 7.0,
+    "description": "A 13-year-old girl discovers that she turns into a giant red panda whenever she gets too excited.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNjM5ZTRiNGYtMjQ1YS00OGZlLThlOGYtMzliN2I2NDg3YWE1XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "256",
+    "title": "Lightyear",
+    "genre": [
+        "Animation",
+        "Action",
+        "Adventure"
+    ],
+    "year": 2022,
+    "rating": 5.8,
+    "description": "While spending years attempting to return home, marooned Space Ranger Buzz Lightyear encounters an army of ruthless robots and numerous allies.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTgxMDQwMDk0OF5BMl5BanBnXkFtZTgwNjU5OTg2NDE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "257",
+    "title": "The Batman",
+    "genre": [
+        "Action",
+        "Crime",
+        "Drama"
+    ],
+    "year": 2022,
+    "rating": 7.8,
+    "description": "When the Riddler, a sadistic serial killer, begins murdering key political figures in Gotham, Batman is forced to investigate the city's hidden corruption and question his family's involvement.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMDdmMTBiNTYtMDIzNi00NGVlLWIzMDYtZTk3MTQ3NGQxZGEwXkEyXkFqcGdeQXVyMzMwOTU5MDk@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "258",
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+    ],
+    "year": 2022,
+    "rating": 6.9,
+    "description": "Doctor Strange teams with a mysterious newcomer who has the ability to enter people's dreams to confront a powerful adversary.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNjE4ZDU3NWEtMmIxZC00OTM1LWIzZmMtMGFmNTg0NjBiMzFhXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "259",
+    "title": "Thor: Love and Thunder",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Comedy"
+    ],
+    "year": 2022,
+    "rating": 6.3,
+    "description": "Thor enlists the help of Valkyrie, Korg and ex-girlfriend Jane Foster to fight Gorr the God Butcher, who intends to make the gods extinct.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BY2Q5MTA5NzEtY2E3Mi00Y2U5LTlhZDctZWZmM2Y4NjIxN2NmXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "260",
+    "title": "Black Panther: Wakanda Forever",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Drama"
+    ],
+    "year": 2022,
+    "rating": 6.7,
+    "description": "The people of Wakanda fight to protect their home from intervening world powers as they mourn the death of King T'Challa.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNTM4NjIxNmEtYWE5NS00NDczLTkyNWQtYThhNmQyZGQzMjM0XkEyXkFqcGdeQXVyODk4OTc3MTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "261",
+    "title": "Nope",
+    "genre": [
+        "Horror",
+        "Mystery",
+        "Sci-Fi"
+    ],
+    "year": 2022,
+    "rating": 7.0,
+    "description": "The residents of a lonely gulch in inland California bear witness to an uncanny, chilling discovery.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjEzODc0NjQyOV5BMl5BanBnXkFtZTgwNzg3OTI3NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "262",
+    "title": "Everything Everywhere All at Once",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Comedy"
+    ],
+    "year": 2022,
+    "rating": 7.8,
+    "description": "An aging Chinese immigrant is swept up in an insane adventure, where she alone can save the world by exploring other universes connecting with the lives she could have led.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYTdiOTIyZTQtNmQ1OS00NjZlLWIyMTgtYzk5Y2M3ZDVmMDk1XkEyXkFqcGdeQXVyMTM1MTE1NDMx._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "263",
+    "title": "RRR",
+    "genre": [
+        "Action",
+        "Drama"
+    ],
+    "year": 2022,
+    "rating": 7.9,
+    "description": "A fictitious story about two legendary revolutionaries and their journey far away from home before they started fighting for their country in the 1920s.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOGEzYzcxYjAtNjU5ZS00YjVlLTk1MDYtNDM1OWZiNTZlNDA0XkEyXkFqcGdeQXVyMTI1NDEyNTM5._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "264",
+    "title": "Aftersun",
+    "genre": [
+        "Drama"
+    ],
+    "year": 2022,
+    "rating": 7.6,
+    "description": "Sophie reflects on the shared joy and private melancholy of a holiday she took with her father twenty years earlier.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZTIxNzYyNGMtOTJkZi00ZWNlLWIzYjItMjVjYTMzYWIyM2M5XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "265",
+    "title": "The Whale",
+    "genre": [
+        "Drama"
+    ],
+    "year": 2022,
+    "rating": 7.2,
+    "description": "A reclusive English teacher suffering from severe obesity attempts to reconnect with his estranged teenage daughter for one last chance at redemption.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTliY2Y1MDItMzdlZi00NGI5LTlhMTYtMDFhNjRlMzI1MGRkXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "266",
+    "title": "Tár",
+    "genre": [
+        "Drama",
+        "Music",
+        "Thriller"
+    ],
+    "year": 2022,
+    "rating": 7.4,
+    "description": "Set in the international world of classical music, the film centers on Lydia Tár, widely considered one of the greatest living composer-conductors and first-ever female chief conductor of a major German orchestra.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOWY4MmFiY2QtMzE1YS00NTg1LWIwOTQtYTI4ZGUyNWQ1ZWM4XkEyXkFqcGdeQXVyMDM2NDM2MQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "267",
+    "title": "Women Talking",
+    "genre": [
+        "Drama"
+    ],
+    "year": 2022,
+    "rating": 7.3,
+    "description": "Do nothing. Stay and fight. Or leave. In 2010, the women of an isolated religious community grapple with reconciling their faith with a series of nightly attacks.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNGZhZGQ4N2YtOGU5ZS00ZTAxLWEzNGYtNDRhZjE4MGI5YjA0XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "268",
+    "title": "Elvis",
+    "genre": [
+        "Biography",
+        "Drama",
+        "Music"
+    ],
+    "year": 2022,
+    "rating": 7.3,
+    "description": "The life of American music icon Elvis Presley, from his childhood to becoming a rock and movie star in the 1950s while maintaining a complex relationship with his manager, Colonel Tom Parker.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BODgwNDMzMzA4OV5BMl5BanBnXkFtZTgwNDE2NjU2NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "269",
+    "title": "Guillermo del Toro's Pinocchio",
+    "genre": [
+        "Animation",
+        "Drama",
+        "Family"
+    ],
+    "year": 2022,
+    "rating": 7.6,
+    "description": "A craftsman named Geppetto who, after losing his son, builds a wooden boy named Pinocchio who is magically brought to life. Geppetto must now care for his wooden child as both navigate a rapidly changing world.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMDI1ZGY3NDMtOWRlOS00MDY4LWJhMGMtMDM4YTUwMjMwZjI5XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "270",
+    "title": "Glass Onion: A Knives Out Mystery",
+    "genre": [
+        "Comedy",
+        "Crime",
+        "Drama"
+    ],
+    "year": 2022,
+    "rating": 7.1,
+    "description": "Famed detective Benoit Blanc travels to Greece to peel back the layers of a mystery surrounding a tech billionaire and his eclectic crew of friends.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYmZlYjBmYjktMzZhZS00ZWYzLTk3OGMtYjgwZDFiNTY4ZjkxXkEyXkFqcGdeQXVyODk4OTc3MTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "271",
+    "title": "Babylon",
+    "genre": [
+        "Comedy",
+        "Drama"
+    ],
+    "year": 2022,
+    "rating": 7.1,
+    "description": "A tale of outsized ambition and outrageous excess, it traces the rise and fall of multiple characters during an era of unbridled decadence and depravity in early Hollywood.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNmU2ZWFiZmMtODM1Ni00ZWQzLThkYWItYzZiNTRjZDk5ZWNlXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "272",
+    "title": "The Fabelmans",
+    "genre": [
+        "Drama"
+    ],
+    "year": 2022,
+    "rating": 7.7,
+    "description": "Growing up in post-World War II era Arizona, young Sammy Fabelman aspires to become a filmmaker as he reaches adolescence, but soon discovers a shattering family secret and explores how the power of films can help him see the truth.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYThkNGMyZjItMTFhNS00NzYxLTk1ZTMtNTZiM2I5YWVmNzZlXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "273",
+    "title": "Avatar: The Way of Water",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Drama"
+    ],
+    "year": 2022,
+    "rating": 7.6,
+    "description": "Jake Sully lives with his newfound family formed on the extrasolar moon Pandora. Once a familiar threat returns to finish what was previously started, Jake must work with Neytiri and the army of the Na'vi race to protect their home.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYjhiNjBlODctY2ZiOC00YjVlLWFlNzAtNTVhNzM1YjI1NzMxXkEyXkFqcGdeQXVyMjQxNTE1MDA@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "274",
+    "title": "Top Gun: Maverick",
+    "genre": [
+        "Action",
+        "Drama"
+    ],
+    "year": 2022,
+    "rating": 8.2,
+    "description": "After more than thirty years of service as one of the Navy's top aviators, Pete Mitchell is where he belongs, pushing the envelope as a courageous test pilot and dodging the advancement in rank that would ground him.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOWQwMzM0OWYtYWM1Mi00ZWI0LTg5NzAtMjczMjMxZDNjNWVkXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "275",
+    "title": "Spider-Man: No Way Home",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+    ],
+    "year": 2021,
+    "rating": 8.2,
+    "description": "With Spider-Man's identity now revealed, Peter asks Doctor Strange for help. When a spell goes wrong, dangerous foes from other worlds start to appear, forcing Peter to discover what it truly means to be Spider-Man.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZWMyYzFjYTYtNTRjYi00OGExLWE2YzgtOGRmYjAxZTU3NzBiXkEyXkFqcGdeQXVyMzQ0MzA0NTM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "276",
+    "title": "Dune: Part One",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Drama"
+    ],
+    "year": 2021,
+    "rating": 8.0,
+    "description": "A noble family becomes embroiled in a war for control over the galaxy's most valuable asset while its scion uncovers his latent destiny.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BN2FjNmEyNWMtYzM0ZS00NjIyLTg5YzYtYThlMGVjNzE1OGViXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "277",
+    "title": "No Time to Die",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Thriller"
+    ],
+    "year": 2021,
+    "rating": 7.3,
+    "description": "James Bond has left active service. His peace is short-lived when Felix Leiter, an old friend from the CIA, turns up asking for help, leading Bond onto the trail of a mysterious villain armed with dangerous new technology.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYWQ2NzQ3NzAlNGVjOS00NjdkLTljMTMtNWFiM2ZiYTc1ZjE1XkEyXkFqcGdeQXVyMjM4NTM5NDY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "278",
+    "title": "The Suicide Squad",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Comedy"
+    ],
+    "year": 2021,
+    "rating": 7.2,
+    "description": "Super-villains Harley Quinn, Bloodsport, Peacemaker and a collection of nutty cons at Belle Reve prison join the super-secret, super-shady Task Force X as they are dropped off at the remote, enemy-infused island of Corto Maltese.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZDg3OWFhMTMtZmZiOC00Yzg0LTgwZjMtNTM4NDE5ZWY3NmNiXkEyXkFqcGdeQXVyMzY0MTE3NzU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "279",
+    "title": "Shang-Chi and the Legend of the Ten Rings",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+    ],
+    "year": 2021,
+    "rating": 7.4,
+    "description": "Shang-Chi must confront the past he thought he left behind when he is drawn into the web of the mysterious Ten Rings organization.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNTliYjlkNDQtMjFlMS00NjMyLWFkOGEtNmIwZjQ5ZDAxOGJkXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "280",
+    "title": "Eternals",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Drama"
+    ],
+    "year": 2021,
+    "rating": 6.3,
+    "description": "The saga of the Eternals, a race of immortal beings who lived on Earth and shaped its history and civilizations.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTExZmVjY2ItYTAzYi00MDdlLWFlOWItYTM3ZWRlNWU5NjVhXkEyXkFqcGdeQXVyODIyOTEyMzY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "281",
+    "title": "Zola",
+    "genre": [
+        "Comedy",
+        "Crime",
+        "Drama"
+    ],
+    "year": 2020,
+    "rating": 6.7,
+    "description": "A Detroit waitress embarks on a wild, outrageous adventure to Florida with a stripper and her entourage.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNzAyZDdlMjItMzYzZi00ZmFjLTk2NzUtMDZmMmRkZWI0MWY0XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "282",
+    "title": "Riders of Justice",
+    "genre": [
+        "Action",
+        "Comedy",
+        "Drama"
+    ],
+    "year": 2020,
+    "rating": 7.5,
+    "description": "A father returns home to his daughter after his wife dies in a seemingly accidental train crash. But when it turns out it might not have been an accident, he teams up with a group of misfit data analysts.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNDY4MDgxMGQtYzc2Yy00OGNhLWE0MjItZDkwMTA3YWJiZmFiXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "283",
+    "title": "Pig",
+    "genre": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+    ],
+    "year": 2021,
+    "rating": 7.2,
+    "description": "A truffle hunter who lives alone in the Oregonian wilderness must return to his past in Portland in search of his beloved foraging pig after she is kidnapped.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZTAzMWQ5NmYtYWVkOS00YWQ3LTgxNjAtNTc4YzA5MTIzMzE4XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "284",
+    "title": "Titane",
+    "genre": [
+        "Drama",
+        "Horror",
+        "Sci-Fi"
+    ],
+    "year": 2021,
+    "rating": 6.4,
+    "description": "A woman with a titanium plate in her head from a childhood accident commits a series of violent acts while hiding a bizarre secret.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNTVlNTg0OTUtMTZlOS00M2RmLWFhNWEtMDRkZjA5YzFjNGZhXkEyXkFqcGdeQXVyMTE5MDY0MjM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "285",
+    "title": "Drive My Car",
+    "genre": [
+        "Drama",
+        "Mystery",
+        "Romance"
+    ],
+    "year": 2021,
+    "rating": 7.6,
+    "description": "A stage actor and director, still grappling with his wife's unexpected death, receives a job offer that takes him to Hiroshima, where he confronts long-suppressed truths.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZjZiNmEzNGMtOGY5NS00ZDE3LTlhNmItNWRmYTUzOTc5OWZhXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "286",
+    "title": "The Hand of God",
+    "genre": [
+        "Drama"
+    ],
+    "year": 2021,
+    "rating": 7.3,
+    "description": "A young man's life is changed by chance when Diego Maradona comes to Naples and an unexpected event forces him to face his future.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BODE1N2Y4ZmItMTQ3Yi00N2EzLWJlYTMtOTg5MTFkMjMzNjI2XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "287",
+    "title": "Petite Maman",
+    "genre": [
+        "Drama",
+        "Fantasy"
+    ],
+    "year": 2021,
+    "rating": 7.5,
+    "description": "Following the loss of her grandmother, eight-year-old Nelly helps pack up her mother's childhood home and meets a girl her age building a hut in the forest who becomes her new friend.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYmUyNjI2NWUtNzY0Ny00YjE1LThlMmMtMzViZDJiMWExYTZlXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "288",
+    "title": "Titane",
+    "genre": [
+        "Drama",
+        "Horror",
+        "Sci-Fi"
+    ],
+    "year": 2021,
+    "rating": 6.4,
+    "description": "A woman with a titanium plate in her head from a childhood accident commits a series of violent acts while hiding a bizarre secret.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNTVlNTg0OTUtMTZlOS00M2RmLWFhNWEtMDRkZjA5YzFjNGZhXkEyXkFqcGdeQXVyMTE5MDY0MjM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "289",
+    "title": "The Worst Person in the World",
+    "genre": [
+        "Comedy",
+        "Drama",
+        "Romance"
+    ],
+    "year": 2021,
+    "rating": 7.9,
+    "description": "The chronicles of four years in the life of Julie, a young woman who navigates the troubled waters of her love life and struggles to find her career path.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNTg1NjFlMTgtYzJkYy00NTZjLWFiZjYtN2Q2YjJiMTFlMDFjXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "290",
+    "title": "Memoria",
+    "genre": [
+        "Drama",
+        "Mystery"
+    ],
+    "year": 2021,
+    "rating": 6.8,
+    "description": "A Scottish woman begins to experience a sonic hallucination - a mysterious booming sound that only she can hear - while visiting her sick sister in Bogota, Colombia.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNDdiOTQwMjEtMzEwOS00NjZhLWI0YTEtNzg0YzZjZjM2NGE3XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "291",
+    "title": "The Mitchells vs. the Machines",
+    "genre": [
+        "Animation",
+        "Action",
+        "Adventure"
+    ],
+    "year": 2021,
+    "rating": 7.6,
+    "description": "A quirky, dysfunctional family's road trip is upended when they find themselves in the middle of the robot apocalypse and suddenly become humanity's unlikeliest last hope.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZjMxZjcxNTEtY2E2My00NjAzLWFlM2MtYmMxOTEwNjQxOGU3XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "292",
+    "title": "Raya and the Last Dragon",
+    "genre": [
+        "Animation",
+        "Action",
+        "Adventure"
+    ],
+    "year": 2021,
+    "rating": 7.4,
+    "description": "In a realm called Kumandra, a re-imagined Earth inhabited by an ancient civilization, a warrior named Raya is determined to find the last dragon.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYjE3OTgzNDktZWZkZC00ZjcxLTliZmItMmM0MTYwNjBmYzdlXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "293",
+    "title": "Barb and Star Go to Vista Del Mar",
+    "genre": [
+        "Comedy"
+    ],
+    "year": 2021,
+    "rating": 6.8,
+    "description": "Barb and Star leave their small midwestern town for the first time ever to go on vacation in Vista Del Mar, Florida, where they soon find themselves tangled up in a villainous plot.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZDdhOTgyOGMtYzI5NS00YWQ4LTk2NWYtM2RiNDA3OTYxMTlmXkEyXkFqcGdeQXVyNjk2NDkzNTQ@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "294",
+    "title": "The Dig",
+    "genre": [
+        "Biography",
+        "Drama",
+        "History"
+    ],
+    "year": 2021,
+    "rating": 7.1,
+    "description": "As WWII looms, a wealthy widow hires an amateur archaeologist to excavate the burial mounds on her estate. When they make a spectacular discovery, others muscled in to claim the glory.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOGE5YWVkMjgtZWYzMS00MmU0LTljMGUtNGU1MTJiMmI2N2Q1XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "295",
+    "title": "Malcolm & Marie",
+    "genre": [
+        "Drama",
+        "Romance"
+    ],
+    "year": 2021,
+    "rating": 6.3,
+    "description": "A filmmaker and his girlfriend return home following a movie premiere as he awaits critics' responses. The evening, however, takes a series of unexpected turns as revelations about their relationship surface.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZmE5Nzc1NTMtMzhlOS00ODYwLWFhNTAtM2Y5ZTg5ZWQwMDc0XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "296",
+    "title": "Da 5 Bloods",
+    "genre": [
+        "Adventure",
+        "Drama",
+        "War"
+    ],
+    "year": 2020,
+    "rating": 6.5,
+    "description": "Four African American Vietnam veterans return to Vietnam. They are in search of the remains of their fallen squad leader and the promise of buried treasure.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYWYxZThlNzctOTZkOS00NjlkLThkMGQtN2M1NGZiNDUwOTY2XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "297",
+    "title": "Wolfwalkers",
+    "genre": [
+        "Animation",
+        "Action",
+        "Adventure"
+    ],
+    "year": 2020,
+    "rating": 8.0,
+    "description": "In a time of superstition and magic, a young apprentice hunter and her father journey to Ireland to help wipe out the last wolf pack. But everything changes when she befriends a free-spirited girl from a mysterious tribe rumoured to transform into wolves by night.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZTQ1OTU1ZWYtNTUxNS00YWJlLTg3MzMtMzJiZTk2ZmI3MTM4XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "298",
+    "title": "Onoda: 10,000 Nights in the Jungle",
+    "genre": [
+        "Biography",
+        "Drama",
+        "History"
+    ],
+    "year": 2021,
+    "rating": 7.3,
+    "description": "The story of the last Japanese soldier to surrender after WWII, who fought in the Philippine jungle until 1974.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNzZjMjJiMTAtZTQ3OS00MDU5LTk2NGEtMjZkNTVlYmYwZTQ5XkEyXkFqcGdeQXVyMTUzNDMzNjk@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "299",
+    "title": "Quo Vadis, Aida?",
+    "genre": [
+        "Drama",
+        "History",
+        "War"
+    ],
+    "year": 2020,
+    "rating": 7.6,
+    "description": "A devastating story of love, courage and loss set in Srebrenica, a city under UN protection in the middle of the war in Bosnia in 1995.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTkyMzU3NGYtYWE1YS00Yzg1LThmNTQtMGFjYjQxN2EzNGYyXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "300",
+    "title": "Collective",
+    "genre": [
+        "Documentary",
+        "Crime",
+        "Drama"
+    ],
+    "year": 2019,
+    "rating": 8.2,
+    "description": "After a tragedy kills 27 people in Romania, a team of journalists investigate corruption that led to even more preventable deaths, while a new Health Minister tries to reform the system from within.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZGIwMzY4MzQtYzk0YS00MDhjLWIxZDMtN2Y1MDU3OWM3MGQxXkEyXkFqcGdeQXVyNjc1NTYyMjg@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "301",
+    "title": "Beanpole",
+    "genre": [
+        "Drama",
+        "War"
+    ],
+    "year": 2019,
+    "rating": 7.3,
+    "description": "In 1945 Leningrad, two young women struggle to recover and survive in the aftermath of the devastating siege.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNTE4ODk5OTctNzZkNy00MjM4LWI4ODQtNzI0OTQ5MjRjZWRlXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "302",
+    "title": "Corpus Christi",
+    "genre": [
+        "Drama"
+    ],
+    "year": 2019,
+    "rating": 7.4,
+    "description": "A young criminal who finds himself transformed by his faith sets out on a mission of deception.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNjQyNTY0OGItOTJiMy00NGFkLTk1YTctOWIxMjQwMjBlNmZiXkEyXkFqcGdeQXVyMjY5ODI4NDk@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "303",
+    "title": "The Platform",
+    "genre": [
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+    ],
+    "year": 2019,
+    "rating": 7.0,
+    "description": "A vertical prison with one cell per level. Two people per cell. One food platform and two minutes per day to feed from up top to bottom of the levels.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTNiOTY4NDgtMzdhNC00YTkwLWJkNjYtNzMxMmZiNzM5NGRkXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "304",
+    "title": "I Lost My Body",
+    "genre": [
+        "Animation",
+        "Drama",
+        "Fantasy"
+    ],
+    "year": 2019,
+    "rating": 7.5,
+    "description": "A severed hand escapes from a lab and goes on a perilous journey through Paris in search of its body.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOGM1OGU4OWEtOTZhOC00YWNiLTg2YjYtZTEwZjI4ZjQ0YTM4XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "305",
+    "title": "Atlantics",
+    "genre": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+    ],
+    "year": 2019,
+    "rating": 6.9,
+    "description": "In Dakar, young Souleiman leaves for Spain on a makeshift boat with other young men, as Ada prepares to marry another man.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMDgwZjg4ZmItYTZkYS00MzlmLWFmMzktYzk5ZDliZWYwNjk5XkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "306",
+    "title": "The Lighthouse",
+    "genre": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+    ],
+    "year": 2019,
+    "rating": 7.5,
+    "description": "Two lighthouse keepers try to maintain their sanity while living on a remote and mysterious New England island in the 1890s.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZjVjOGJlYjQtMGNiZC00MWFmLTgwZGItOWZiM2VkZjJiN2ZlXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "307",
+    "title": "Paddington",
+    "genre": [
+        "Adventure",
+        "Comedy",
+        "Family"
+    ],
+    "year": 2014,
+    "rating": 7.3,
+    "description": "A young Peruvian bear with a passion for all things British travels to London in search of a home, finding the assistance of the Brown family.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTczNzEyNDQ2OF5BMl5BanBnXkFtZTgwOTM5ODg4MzE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "308",
+    "title": "Paddington 2",
+    "genre": [
+        "Adventure",
+        "Comedy",
+        "Family"
+    ],
+    "year": 2017,
+    "rating": 7.8,
+    "description": "Paddington, now happily settled with the Brown family and a popular member of the local community, picks up a series of odd jobs to buy a unique pop-up book for his Aunt Lucy's 100th birthday, only for the book to be stolen.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMzE3NjUyMzU4Ml5BMl5BanBnXkFtZTgwMzAzNjk5MzI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "309",
+    "title": "Hunt for the Wilderpeople",
+    "genre": [
+        "Adventure",
+        "Comedy",
+        "Drama"
+    ],
+    "year": 2016,
+    "rating": 7.9,
+    "description": "A national manhunt is ordered for a rebellious kid and his foster uncle who go on the run in the New Zealand bush.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjIxMjkxODM0N15BMl5BanBnXkFtZTgwOTk3ODg1ODE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "310",
+    "title": "What We Do in the Shadows",
+    "genre": [
+        "Comedy",
+        "Horror"
+    ],
+    "year": 2014,
+    "rating": 7.6,
+    "description": "Viago, Deacon, and Vladislav are vampires who are finding that modern life has them struggling with the mundane - like paying rent, keeping up with the chore wheel, trying to get into nightclubs, and overcoming flatmate conflicts.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNjE1MmJiNGQtNjA4ZS00MDlhLThiY2UtMTc3NzIxN2Y2OGZjXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "311",
+    "title": "Thor: Ragnarok",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Comedy"
+    ],
+    "year": 2017,
+    "rating": 7.9,
+    "description": "Imprisoned on the planet Sakaar, Thor must race against time to return to Asgard and stop Ragnarök, the destruction of his world, at the hands of the powerful and ruthless villain Hela.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjMyNDkzMzI1OF5BMl5BanBnXkFtZTgwODcxODg5MjI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "312",
+    "title": "Guardians of the Galaxy",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Comedy"
+    ],
+    "year": 2014,
+    "rating": 8.0,
+    "description": "A group of intergalactic criminals must pull together to stop a fanatical warrior with plans to purge the universe.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTAwMjU5OTgxNjZeQTJeQWpwZ15BbWU4MDUxNDYxNTMx._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "313",
+    "title": "Captain America: The Winter Soldier",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+    ],
+    "year": 2014,
+    "rating": 7.7,
+    "description": "As Steve Rogers struggles to embrace his role in the modern world, he teams up with a fellow Avenger and S.H.I.E.L.D agent, Black Widow, to battle a new threat from history: an assassin known as the Winter Soldier.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMzA2NDkwODAwM15BMl5BanBnXkFtZTgwODk5MTgwMTE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "314",
+    "title": "Iron Man",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+    ],
+    "year": 2008,
+    "rating": 7.9,
+    "description": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTczNTI2ODUwOF5BMl5BanBnXkFtZTcwMTU0NTIzMw@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "315",
+    "title": "The Avengers",
+    "genre": [
+        "Action",
+        "Sci-Fi"
+    ],
+    "year": 2012,
+    "rating": 8.0,
+    "description": "Earth's mightiest heroes must come together and learn to fight as a team if they are going to stop the mischievous Loki and his alien army from enslaving humanity.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNDYxNjQyMjAtNTdiOS00NGYwLWFmNTAtNThmYjU5ZGM2NTg5XkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "316",
+    "title": "Captain America: Civil War",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+    ],
+    "year": 2016,
+    "rating": 7.8,
+    "description": "Political involvement in the Avengers' affairs causes a rift between Captain America and Iron Man.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjQ0MTgyNjAxMV5BMl5BanBnXkFtZTgwNjUzMDkxNzE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "317",
+    "title": "Black Panther",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+    ],
+    "year": 2018,
+    "rating": 7.3,
+    "description": "T'Challa, heir to the hidden but advanced kingdom of Wakanda, must step forward to lead his people into a new future and must confront a challenger from his country's past.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTg1MTY2MjYzNV5BMl5BanBnXkFtZTgwMTc4NTMwNDI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "318",
+    "title": "Ant-Man",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Comedy"
+    ],
+    "year": 2015,
+    "rating": 7.3,
+    "description": "Armed with a super-suit with the astonishing ability to shrink in scale but increase in strength, cat burglar Scott Lang must embrace his inner hero and help his mentor, Dr. Hank Pym, plan and pull off a heist.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTAwNWNkOWUtNTYxNy00YmI3LWEyMDUtNDkzZGQ5ODE1MGM3XkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "319",
+    "title": "Wonder Woman",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+    ],
+    "year": 2017,
+    "rating": 7.4,
+    "description": "When a pilot crashes and tells of conflict in the outside world, Diana, an Amazonian warrior in training, leaves home to fight a war, discovering her full powers and true destiny.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTYzODQzYjQtZTc0MC00ZDJlLTkzMDgtOTk4YTNkYjFlZDM4XkEyXkFqcGdeQXVyODk4OTc3MTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "320",
+    "title": "Deadpool",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Comedy"
+    ],
+    "year": 2016,
+    "rating": 8.0,
+    "description": "A wisecracking mercenary gets experimented on and becomes immortal but ugly, and sets out to track down the man who ruined his looks.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYzE5MjY1ZDgtMTkyNC00MTMyLTJhMTYtOTU1MDgwZmViZTE3XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "321",
+    "title": "X-Men: Days of Future Past",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+    ],
+    "year": 2014,
+    "rating": 7.9,
+    "description": "The X-Men send Wolverine to the past in a desperate effort to change history and prevent an event that results in doom for both humans and mutants.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNzk3MTcyNjg1MV5BMl5BanBnXkFtZTgwMDczNTc1MDE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "322",
+    "title": "The Dark Knight Returns",
+    "genre": [
+        "Animation",
+        "Action",
+        "Adventure"
+    ],
+    "year": 2012,
+    "rating": 8.0,
+    "description": "A 55-year-old Bruce Wayne comes out of retirement to fight crime in Gotham City, but soon faces opposition from the government, Superman, and a new generation of criminals.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZjFhYjViZTQtY2M2Yy00MzZmLWIzNWEtYTE1MzQ2NGY5ZTM3XkEyXkFqcGdeQXVyMTg3MDU0NTc@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "323",
+    "title": "Superman: The Movie",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+    ],
+    "year": 1978,
+    "rating": 7.4,
+    "description": "An alien orphan is sent from his dying planet to Earth, where he grows up to become a masked crusader who fights for justice.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMzA0YWMwMTUtMTVhNC00NjRkLWE2ZTgtOWEwNzY3YTBkZjZkXkEyXkFqcGdeQXVyNjc1NTYyMjg@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "324",
+    "title": "Batman Begins",
+    "genre": [
+        "Action",
+        "Crime"
+    ],
+    "year": 2005,
+    "rating": 8.2,
+    "description": "After training with his mentor, Batman begins his fight to free crime-ridden Gotham City from corruption.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTY4YjI2N2MtYmFlMC00ZjcyLTg3YjEtMDQyM2ZjYzQ1ZWMwXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "325",
+    "title": "Mission: Impossible – Fallout",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Thriller"
+    ],
+    "year": 2018,
+    "rating": 7.7,
+    "description": "Ethan Hunt and his IMF team, along with some familiar allies, race against time after a mission gone wrong.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNjRlZmM0ODktY2RjNS00ZDdjLWJhZGYtNDljNWZkMGM1ZTFjXkEyXkFqcGdeQXVyNjAyODU4MDY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "326",
+    "title": "John Wick",
+    "genre": [
+        "Action",
+        "Crime",
+        "Thriller"
+    ],
+    "year": 2014,
+    "rating": 7.4,
+    "description": "An ex-hit-man comes out of retirement to track down the gangsters that killed his dog and took his car.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTU2NjA1ODgzMF5BMl5BanBnXkFtZTgwMTM2MTI4MjE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "327",
+    "title": "John Wick: Chapter 2",
+    "genre": [
+        "Action",
+        "Crime",
+        "Thriller"
+    ],
+    "year": 2017,
+    "rating": 7.5,
+    "description": "After returning to the criminal underworld to repay a debt, John Wick discovers that a large bounty has been put on his life.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjE2MDkyNzIwMV5BMl5BanBnXkFtZTgwNjUyMjA4MDI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "328",
+    "title": "John Wick: Chapter 3 - Parabellum",
+    "genre": [
+        "Action",
+        "Crime",
+        "Thriller"
+    ],
+    "year": 2019,
+    "rating": 7.4,
+    "description": "John Wick is on the run after killing a member of the international assassin's guild, and with a $14 million price tag on his head, he is the target of hit men and women everywhere.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMDg2M2I0MzctMGQ4Ny00OWY5LTk3YjAtZTNhZjA0OWUwMjUwXkEyXkFqcGdeQXVyNjg2NjQwMDQ@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "329",
+    "title": "The Raid: Redemption",
+    "genre": [
+        "Action",
+        "Crime",
+        "Thriller"
+    ],
+    "year": 2011,
+    "rating": 7.6,
+    "description": "A SWAT team becomes trapped in a tenement run by a ruthless mobster and his army of killers and thugs.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTg3MTU3NzQ3OF5BMl5BanBnXkFtZTcwMTY3MzA2Ng@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "330",
+    "title": "The Raid 2",
+    "genre": [
+        "Action",
+        "Crime",
+        "Drama"
+    ],
+    "year": 2014,
+    "rating": 8.0,
+    "description": "Only a short time after the first raid, Rama goes undercover with the thugs of Jakarta and plans to bring down the corruption that runs through the police force all the way to the top.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjM3NzMzMzk0Ml5BMl5BanBnXkFtZTgwMDU3ODk3MDE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "331",
+    "title": "Inglourious Basterds",
+    "genre": [
+        "Adventure",
+        "Drama",
+        "War"
+    ],
+    "year": 2009,
+    "rating": 8.3,
+    "description": "In Nazi-occupied France during World War II, a plan to assassinate Nazi leaders by a group of Jewish U.S. soldiers coincides with a theatre owner's vengeful plans for the same.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTJiNDEzOWYtMTVjOC00ZjlmLWE0NGMtZmE1OWVmZDQ2OWJhXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "332",
+    "title": "Kill Bill: Volume 1",
+    "genre": [
+        "Action",
+        "Crime",
+        "Drama"
+    ],
+    "year": 2003,
+    "rating": 8.2,
+    "description": "After awakening from a four-year coma, a former assassin wreaks vengeance on the team of assassins who betrayed her.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNzM3NDFhYTAtYmU1My00NzFlLWE1NWEtYTdjNzgzODc1NDIwXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "333",
+    "title": "Kill Bill: Volume 2",
+    "genre": [
+        "Action",
+        "Crime",
+        "Drama"
+    ],
+    "year": 2004,
+    "rating": 8.0,
+    "description": "The Bride continues her quest of vengeance against her former boss and lover Bill, the reclusive bouncer Budd, and the treacherous one-eyed Elle.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNmI1MDZhY2QtMTIzNy00OGQwLThmODUtYTQwNjFkOTZlZDZiXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "334",
+    "title": "Pulp Fiction",
+    "genre": [
+        "Crime",
+        "Drama"
+    ],
+    "year": 1994,
+    "rating": 8.9,
+    "description": "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNGNhMDIzZTUtNTBlZi00MTRlLWFjM2ItYzViMjE3YzI5MjljXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "335",
+    "title": "Once Upon a Time in America",
+    "genre": [
+        "Crime",
+        "Drama"
+    ],
+    "year": 1984,
+    "rating": 8.4,
+    "description": "A former Prohibition-era Jewish gangster returns to the Lower East Side of Manhattan 35 years later, where he must once again confront the ghosts and regrets of his old life.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMGFkNWI4MTMtNGQ0OC00MWVmLTk3MTktOGYxN2Y2YWVkZWE2XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "336",
+    "title": "Mulholland Drive",
+    "genre": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+    ],
+    "year": 2001,
+    "rating": 7.9,
+    "description": "After a car wreck on the winding Mulholland Drive renders a woman amnesiac, she and a perky Hollywood-hopeful search for clues and answers across Los Angeles in a twisting venture beyond dreams and reality.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNzNkZTIxODAtZGIzOC00N2YxLWIzNjMtMTVmM2ExZjU2MzVhXkEyXkFqcGdeQXVyNDk3NzU2MTQ@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "337",
+    "title": "Blue Velvet",
+    "genre": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+    ],
+    "year": 1986,
+    "rating": 7.8,
+    "description": "The discovery of a severed human ear found in a field leads a young man on an investigation related to a beautiful, mysterious nightclub singer and a group of psychopathic criminals who have kidnapped her child.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNThlZWUwMjktNGJkZC00ZjViLWFkMTEtOTJhZGI2YTQ2N2NjXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "338",
+    "title": "Lost Highway",
+    "genre": [
+        "Crime",
+        "Drama",
+        "Mystery"
+    ],
+    "year": 1997,
+    "rating": 7.5,
+    "description": "After being accused of his wife's murder, a jazz musician finds himself inexplicably transformed into a young mechanic.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZjUzZjE2NDMtNGNlZC00OTIxLTg4Y2ItYmMzNDZlMjQzNTgwXkEyXkFqcGdeQXVyMjUzOTY1NTc@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "339",
+    "title": "2001: A Space Odyssey",
+    "genre": [
+        "Mystery",
+        "Sci-Fi"
+    ],
+    "year": 1968,
+    "rating": 8.3,
+    "description": "After discovering a mysterious artifact buried beneath the Lunar surface, mankind sets off on a quest to find its origins with help from intelligent supercomputer H.A.L. 9000.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMmNlYzRiNDctZWNhMi00MzI4LThkZTctZTM3ZTg2NDQ5NTk1XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "340",
+    "title": "Stalker",
+    "genre": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+    ],
+    "year": 1979,
+    "rating": 8.1,
+    "description": "A guide leads two men through an area known as the Zone to find a room that grants wishes.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMDgwODNmMGItMDcwYi00OWZjLTgyZjMtYjQ4Njk4NzE3ZTc0XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "341",
+    "title": "Mirror",
+    "genre": [
+        "Biography",
+        "Drama"
+    ],
+    "year": 1975,
+    "rating": 8.2,
+    "description": "Loosely autobiographical and non-linear film about the director's father, childhood memories, and contemporary events from various periods of Soviet history.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNGFlOTIyZjEtM2M0ZS00MGQ4LWFhNGMtYzZhYWUwNDgzOWM0XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "342",
+    "title": "Andrei Rublev",
+    "genre": [
+        "Biography",
+        "Drama",
+        "History"
+    ],
+    "year": 1966,
+    "rating": 8.1,
+    "description": "The life, times and afflictions of the fifteenth-century Russian icon painter Andrei Rublev.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOTBkNGZlN2YtMzgzNC00OGQzLTlkZmYtZjA5OGJjM2ZhODM4XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "343",
+    "title": "Solaris",
+    "genre": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+    ],
+    "year": 1972,
+    "rating": 8.1,
+    "description": "A psychologist is sent to a station orbiting a distant planet in order to discover what has caused the crew to go insane.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZmY4Yjc0OWQtZmNhZS00YzJiLWI2YjAtNzM4NDZiMTZiMmNjXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "344",
+    "title": "Nostalghia",
+    "genre": [
+        "Drama"
+    ],
+    "year": 1983,
+    "rating": 8.0,
+    "description": "An Italian woman and a Russian writer travel through Italy, together but not together, as the writer considers his own alienation from his native land.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTQwNjI3ODE0NF5BMl5BanBnXkFtZTcwMzM1NzMwNA@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "345",
+    "title": "The Sacrifice",
+    "genre": [
+        "Drama"
+    ],
+    "year": 1986,
+    "rating": 8.0,
+    "description": "A retired journalist, actor and critic who lives on an island off the Swedish coast makes a pact with God when nuclear war breaks out.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYTkyZmQ3ZmEtMDE1OS00OGQwLTgzMTktNDI4YTgxYmZjMzAyXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "346",
+    "title": "Persona",
+    "genre": [
+        "Drama"
+    ],
+    "year": 1966,
+    "rating": 8.1,
+    "description": "A young nurse is put in charge of an actress who has suddenly gone mute, and finds that the boundary between their personas begins to blur.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYTJkNGQyZDgtZWNiOS00NGU4LTljZmMtMzYwYzNmZWY3ODE3XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "347",
+    "title": "Wild Strawberries",
+    "genre": [
+        "Drama"
+    ],
+    "year": 1957,
+    "rating": 8.2,
+    "description": "After getting an honorary degree, an old doctor thinks back on his life while traveling with his daughter-in-law.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNDU4ZGJmNjctYjM4ZS00NWMyLWI4NjAtYWVlNGRiNmY2YjJlXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "348",
+    "title": "The Seventh Seal",
+    "genre": [
+        "Drama",
+        "Fantasy"
+    ],
+    "year": 1957,
+    "rating": 8.1,
+    "description": "A medieval knight, Antonius Block, plays chess against Death and tries to learn about God while the Black Death ravages Sweden.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOWM0OTQyOTEtNTlhMy00YTU2LTgxZGMtYWFmMjAyYjlmYzA3XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "349",
+    "title": "Scenes from a Marriage",
+    "genre": [
+        "Drama",
+        "Romance"
+    ],
+    "year": 1973,
+    "rating": 8.3,
+    "description": "A television series following the breakdown of a marriage and what came before and after.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYjRkNDQ5ZjEtZjkwNy00MjU5LThlZjAtM2JiMzZlMmUwYTRiXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "350",
+    "title": "Fanny and Alexander",
+    "genre": [
+        "Drama",
+        "Fantasy"
+    ],
+    "year": 1982,
+    "rating": 8.1,
+    "description": "A young boy and his sister are brought up in a large Swedish family at the beginning of the twentieth century. After their father's death, their mother marries a strict bishop, forcing the children to grow up in a gloomy environment.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZGQ5M2E5NDctYzlmYy00NTgwLThiZmMtODgzOTk3NmQ1ZjliXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "351",
+    "title": "The 400 Blows",
+    "genre": [
+        "Crime",
+        "Drama"
+    ],
+    "year": 1959,
+    "rating": 8.1,
+    "description": "A young boy, left without attention, delves into a life of petty crime.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNGViZWZkZmUtYzE1Mi00ZGNlLWI4NzYtZWU5NWEwYjljNDRlXkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "352",
+    "title": "Breathless",
+    "genre": [
+        "Crime",
+        "Drama",
+        "Romance"
+    ],
+    "year": 1960,
+    "rating": 7.7,
+    "description": "A small-time thief steals a car and impulsively murders a motorcycle policeman. Wanted by the authorities, he attempts to persuade a young American journalism student to run away with him to Italy.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMGIzZTExNWEtNTM3Yy00NmFlLTkxMmYtNmEyZTFhOGVhMTFkXkEyXkFqcGdeQXVyMjUzOTY1NTc@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "353",
+    "title": "The Rules of the Game",
+    "genre": [
+        "Comedy",
+        "Drama"
+    ],
+    "year": 1939,
+    "rating": 8.0,
+    "description": "A tragic farce about the romantic pursuits of a group of French upper-class individuals.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZDM3MjA1NmYtMzM3Yy00ZmNhLWFkNjAtNTg2NWExNGNiZDhhXkEyXkFqcGdeQXVyNDY3MDc1NQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "354",
+    "title": "Grand Illusion",
+    "genre": [
+        "Drama",
+        "War"
+    ],
+    "year": 1937,
+    "rating": 8.2,
+    "description": "During World War I, two French soldiers are taken prisoner by the Germans and attempt to escape.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNDgzMjE3OTEtZTNhMS00N2NkLTlhOGItNTEzMDE2YzgyNjZmXkEyXkFqcGdeQXVyNDY3MDc1NQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "355",
+    "title": "L'Atalante",
+    "genre": [
+        "Drama",
+        "Romance"
+    ],
+    "year": 1934,
+    "rating": 8.0,
+    "description": "A barge captain marries, but life on the canals of France causes problems for the young couple.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNjBiZWQ0NWQtNDE5Yi00MTRkLThlM2MtMzJjY2E2ZmE3Y2U4XkEyXkFqcGdeQXVyNDY3MDc1NQ@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "356",
+    "title": "Au Revoir les Enfants",
+    "genre": [
+        "Biography",
+        "Drama",
+        "History"
+    ],
+    "year": 1987,
+    "rating": 8.2,
+    "description": "A French boarding school teacher risks his life and those of his colleagues when he takes in three Jewish students and conceals their identities.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYzZlMWJmNzMtYzE5Ny00YTMyLWJiNWUtZGNhZGEyODc2NjlhXkEyXkFqcGdeQXVyMjUzOTY1NTc@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "357",
+    "title": "Umberto D.",
+    "genre": [
+        "Drama"
+    ],
+    "year": 1952,
+    "rating": 8.2,
+    "description": "An old man's life in retirement-aged poverty is illuminated through his relationship with his faithful dog.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjM2NjkxOTc1MV5BMl5BanBnXkFtZTYwMjM3MDA2._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "358",
+    "title": "Sholay",
+    "genre": [
+        "Action",
+        "Adventure",
+        "Drama"
+    ],
+    "year": 1975,
+    "rating": 8.2,
+    "description": "Two criminals are hired by a retired police officer to capture the ruthless dacoit Gabbar Singh.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNWY2ODYzYWEtOTA5Yi00YTkxLTllZWEtNjExNmYzNTE3ODdiXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "359",
+    "title": "3 Idiots",
+    "genre": [
+        "Comedy",
+        "Drama"
+    ],
+    "year": 2009,
+    "rating": 8.4,
+    "description": "Two friends are searching for their long lost companion. They revisit their college days and recall the memories of their friend who inspired them to think differently.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNTkyOGVjMGEtNmQzZi00NzFlLTlhOWQtODYyMDc2ZGJmYzFhXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "360",
+    "title": "Lagaan: Once Upon a Time in India",
+    "genre": [
+        "Adventure",
+        "Drama",
+        "Musical"
+    ],
+    "year": 2001,
+    "rating": 8.1,
+    "description": "The people of a small village in Victorian India stake their future on a game of cricket against their ruthless British rulers.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNGIyMGU2ZDYtNGI3NC00ZTk4LTllM2YtYWNhNjI2ZGM1ZDUwXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "361",
+    "title": "Dil Chahta Hai",
+    "genre": [
+        "Comedy",
+        "Drama",
+        "Romance"
+    ],
+    "year": 2001,
+    "rating": 8.0,
+    "description": "Three inseparable childhood friends are just out of college. Nothing comes between them - until they each fall in love, and their wildly different approaches to romance begin to tear their friendship apart.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMDRiMGM0OTItMjYwMy00MTc4LTk0MjQtMzg5NzNmMmM5Mzg4XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "362",
+    "title": "Gangs of Wasseypur",
+    "genre": [
+        "Action",
+        "Crime",
+        "Drama"
+    ],
+    "year": 2012,
+    "rating": 8.2,
+    "description": "A clash between the powerful Ramadhar Singh and the aspiring Shahid Khan results in a revenge saga that spans several decades.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOGIxNjkwMzktNTJiMS00OGY5LThmNmMtMDgxNDgzNzA0NGY0XkEyXkFqcGdeQXVyMjQ5NDg0NTk@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "363",
+    "title": "Dhobi Ghat",
+    "genre": [
+        "Drama",
+        "Romance"
+    ],
+    "year": 2011,
+    "rating": 7.0,
+    "description": "Set against the backdrop of Mumbai, four people from different walks of life find their fates entwined.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjA3MjgxNjg4NF5BMl5BanBnXkFtZTcwODQ1MjkzNg@@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "364",
+    "title": "Andhadhun",
+    "genre": [
+        "Crime",
+        "Mystery",
+        "Thriller"
+    ],
+    "year": 2018,
+    "rating": 8.3,
+    "description": "A series of mysterious events change the life of a blind pianist, who now must report a crime that he should technically know nothing of.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZWZhMjhhZmYtOTIzOC00MGYzLWI1OGUtNGY0ZjE1OTM4ZTZjXkEyXkFqcGdeQXVyNDAzNDk0MTQ@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "365",
+    "title": "Mughal-E-Azam",
+    "genre": [
+        "Drama",
+        "History",
+        "Musical"
+    ],
+    "year": 1960,
+    "rating": 8.2,
+    "description": "A Mughal emperor's son falls in love with a court dancer and must marry against his father's wishes.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BODQ3ZTQ2NjAtZGRiOS00YTMxLTk0N2QtYWY3OTI4NWIwNmY1XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "366",
+    "title": "Haider",
+    "genre": [
+        "Action",
+        "Crime",
+        "Drama"
+    ],
+    "year": 2014,
+    "rating": 8.0,
+    "description": "A young man returns home to Kashmir after his father's disappearance to discover disturbing truths about his family and the political situation in the region.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOGVmZDU1MmItODAxNy00ZTI4LThmZWQtMzY0Y2MxOGUwY2E0XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "367",
+    "title": "Bahubali 2: The Conclusion",
+    "genre": [
+        "Action",
+        "Drama"
+    ],
+    "year": 2017,
+    "rating": 8.2,
+    "description": "When Shiva, the son of Bahubali, learns about his heritage, he begins to look for answers. His story is juxtaposed with past events that unfolded in the Mahishmati Kingdom.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYWVlMjVkYjMtOGM3Yy00MWZkLWFkYjQtOTMxNzFjYjc2NTRhXkEyXkFqcGdeQXVyODE5NzE3OTE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "368",
+    "title": "Article 15",
+    "genre": [
+        "Crime",
+        "Drama",
+        "Mystery"
+    ],
+    "year": 2019,
+    "rating": 8.1,
+    "description": "A police officer in India uncovers a shocking conspiracy about the caste system when investigating the disappearance of girls in a village.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOWQzZDgzZGQtZGEzZS00NmYyLTk4ZjktNGU2MDU1OGJlZTQ1XkEyXkFqcGdeQXVyODE5NzE3OTE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "369",
+    "title": "Pink",
+    "genre": [
+        "Crime",
+        "Drama",
+        "Thriller"
+    ],
+    "year": 2016,
+    "rating": 8.2,
+    "description": "A courtroom drama which deals with the issue of sexual assault and consent.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMzhjMjY2MDUtZDlhZS00Mjk5LWExN2QtM2E0MmUxMWVhMGJmXkEyXkFqcGdeQXVyODE5NzE3OTE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "370",
+    "title": "Talvar",
+    "genre": [
+        "Crime",
+        "Drama",
+        "Mystery"
+    ],
+    "year": 2015,
+    "rating": 8.2,
+    "description": "A true crime drama about the investigation into the murder of a teenager in a seemingly closed room, and the accusations made against her own parents.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjM5NTEyNDUyMl5BMl5BanBnXkFtZTgwNDI1Njg1NjE@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "371",
+    "title": "The Good, the Bad and the Ugly",
+    "genre": [
+        "Adventure",
+        "Western"
+    ],
+    "year": 1966,
+    "rating": 8.8,
+    "description": "A bounty hunting scam joins two men in an uneasy alliance against a third in a race to find a fortune in gold buried in a remote cemetery.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNjJlYmNkZGItM2NhYy00MjlmLTk5NmQtNjg1NmM2ODU4OTMwXkEyXkFqcGdeQXVyMjUzOTY1NTc@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "372",
+    "title": "Lawrence of Arabia",
+    "genre": [
+        "Adventure",
+        "Biography",
+        "Drama"
+    ],
+    "year": 1962,
+    "rating": 8.3,
+    "description": "The story of T.E. Lawrence, the English officer who successfully united and led the diverse, often warring, Arab tribes during World War I in order to fight the Turks.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYWY5ZjhjNTktZmI0ZC00Yjg3LWIwZjgtMzdhMTVmMzIzMzFiXkEyXkFqcGdeQXVyNjUwNzk3NDc@._V1_SX300.jpg",
+    "stream_url": ""
+},
+{
+    "id": "373",
+    "title": "Apocalypse Now",
+    "genre": [
+        "Drama",
+        "Mystery",
+        "War"
+    ],
+    "year": 1979,
+    "rating": 8.4,
+    "description": "A U.S. Army officer serving in Vietnam is tasked with assassinating a renegade Special Forces Colonel who sees himself as a god.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMDdhOGJlNzUtNGUxNS00ZmQ4LWJiMWMtYjY4YTgzZDZiNjM3XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+    "stream_url": ""
+},
