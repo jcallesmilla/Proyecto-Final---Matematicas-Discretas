@@ -789,6 +789,141 @@ class RecommendationResultsView(ctk.CTkFrame):
 
 
 # ============================================================
+# Vote history views
+# ============================================================
+class VoteHistoryView(ctk.CTkFrame):
+    """Muestra el historial de likes/dislikes del usuario actual con pósters."""
+
+    def __init__(self, master, graph: GraphEngine, user: str, on_back, on_play, **kw):
+        super().__init__(master, fg_color=BG_DARK, **kw)
+        self.graph = graph
+        self.user = user
+        self.on_back = on_back
+        self.on_play = on_play
+
+        wrapper = ctk.CTkScrollableFrame(self, fg_color=BG_DARK)
+        wrapper.pack(fill="both", expand=True)
+
+        top = ctk.CTkFrame(wrapper, fg_color=BG_DARK)
+        top.pack(fill="x", padx=20, pady=10)
+        ctk.CTkButton(top, text="← Volver", fg_color="#333333",
+                       hover_color="#444444", font=(FONT_FAMILY, 13, "bold"),
+                       command=on_back).pack(anchor="w")
+
+        title = ctk.CTkLabel(top, text=f"Historial de votos — {user}",
+                              font=(FONT_FAMILY, 20, "bold"), text_color=TEXT_WHITE)
+        title.pack(anchor="w", pady=(8, 0))
+
+        likes = sorted(self.graph.likes.get(user, set()))
+        dislikes = sorted(self.graph.dislikes.get(user, set()))
+
+        body = ctk.CTkFrame(wrapper, fg_color=BG_DARK)
+        body.pack(fill="both", expand=True, padx=20, pady=10)
+
+        left = ctk.CTkFrame(body, fg_color=BG_DARK)
+        left.pack(side="left", fill="both", expand=True, padx=(0, 10))
+        ctk.CTkLabel(left, text="👍 Likes", font=(FONT_FAMILY, 16, "bold"), text_color=TEXT_WHITE).pack(anchor="w")
+        if likes:
+            grid = ctk.CTkFrame(left, fg_color=BG_DARK)
+            grid.pack(fill="both", pady=(8, 0))
+            cols = 4
+            for i, mid in enumerate(likes):
+                movie = self.graph.movies.get(mid)
+                if movie:
+                    SmallMovieCard(grid, movie, self.on_play).grid(row=i // cols, column=i % cols, padx=6, pady=6)
+                else:
+                    ctk.CTkLabel(grid, text=mid, font=(FONT_FAMILY, 12), text_color=TEXT_GRAY).grid(row=i // cols, column=i % cols, padx=6, pady=6)
+        else:
+            ctk.CTkLabel(left, text="(Sin likes)", font=(FONT_FAMILY, 12), text_color=TEXT_DIM).pack(anchor="w", pady=4)
+
+        right = ctk.CTkFrame(body, fg_color=BG_DARK)
+        right.pack(side="left", fill="both", expand=True, padx=(10, 0))
+        ctk.CTkLabel(right, text="👎 Dislikes", font=(FONT_FAMILY, 16, "bold"), text_color=TEXT_WHITE).pack(anchor="w")
+        if dislikes:
+            grid2 = ctk.CTkFrame(right, fg_color=BG_DARK)
+            grid2.pack(fill="both", pady=(8, 0))
+            cols2 = 4
+            for i, mid in enumerate(dislikes):
+                movie = self.graph.movies.get(mid)
+                if movie:
+                    SmallMovieCard(grid2, movie, self.on_play).grid(row=i // cols2, column=i % cols2, padx=6, pady=6)
+                else:
+                    ctk.CTkLabel(grid2, text=mid, font=(FONT_FAMILY, 12), text_color=TEXT_GRAY).grid(row=i // cols2, column=i % cols2, padx=6, pady=6)
+        else:
+            ctk.CTkLabel(right, text="(Sin dislikes)", font=(FONT_FAMILY, 12), text_color=TEXT_DIM).pack(anchor="w", pady=4)
+
+
+class AllUsersVotesView(ctk.CTkFrame):
+    """Muestra likes y dislikes de todos los usuarios conocidos con pósters."""
+
+    def __init__(self, master, graph: GraphEngine, on_back, on_play, **kw):
+        super().__init__(master, fg_color=BG_DARK, **kw)
+        self.graph = graph
+        self.on_back = on_back
+        self.on_play = on_play
+
+        wrapper = ctk.CTkScrollableFrame(self, fg_color=BG_DARK)
+        wrapper.pack(fill="both", expand=True)
+
+        top = ctk.CTkFrame(wrapper, fg_color=BG_DARK)
+        top.pack(fill="x", padx=20, pady=10)
+        ctk.CTkButton(top, text="← Volver", fg_color="#333333",
+                       hover_color="#444444", font=(FONT_FAMILY, 13, "bold"),
+                       command=on_back).pack(anchor="w")
+
+        title = ctk.CTkLabel(top, text="Votos de todos los usuarios",
+                              font=(FONT_FAMILY, 20, "bold"), text_color=TEXT_WHITE)
+        title.pack(anchor="w", pady=(8, 0))
+
+        body = ctk.CTkFrame(wrapper, fg_color=BG_DARK)
+        body.pack(fill="both", expand=True, padx=20, pady=10)
+
+        users = sorted(set(list(self.graph.likes.keys()) + list(self.graph.dislikes.keys())))
+        if not users:
+            ctk.CTkLabel(body, text="(No hay votos registrados)", font=(FONT_FAMILY, 13), text_color=TEXT_DIM).pack()
+            return
+
+        for u in users:
+            block = ctk.CTkFrame(body, fg_color="#1b1b1b", corner_radius=6)
+            block.pack(fill="x", pady=6)
+            header = ctk.CTkLabel(block, text=u, font=(FONT_FAMILY, 14, "bold"), text_color=TEXT_WHITE)
+            header.pack(anchor="w", padx=8, pady=(6, 0))
+
+            likes = sorted(self.graph.likes.get(u, set()))
+            dislikes = sorted(self.graph.dislikes.get(u, set()))
+
+            sub = ctk.CTkFrame(block, fg_color="#1b1b1b")
+            sub.pack(fill="x", padx=8, pady=(4, 8))
+            left = ctk.CTkFrame(sub, fg_color="#1b1b1b")
+            left.pack(side="left", fill="both", expand=True)
+            ctk.CTkLabel(left, text=f"👍 {len(likes)}", font=(FONT_FAMILY, 12, "bold"), text_color=GREEN_LIKE).pack(anchor="w")
+            if likes:
+                grid = ctk.CTkFrame(left, fg_color="#1b1b1b")
+                grid.pack(fill="x")
+                cols = 6
+                for i, mid in enumerate(likes):
+                    movie = self.graph.movies.get(mid)
+                    if movie:
+                        SmallMovieCard(grid, movie, self.on_play).grid(row=i // cols, column=i % cols, padx=4, pady=4)
+                    else:
+                        ctk.CTkLabel(grid, text=mid, font=(FONT_FAMILY, 11), text_color=TEXT_GRAY).grid(row=i // cols, column=i % cols, padx=4, pady=4)
+
+            right = ctk.CTkFrame(sub, fg_color="#1b1b1b")
+            right.pack(side="left", fill="both", expand=True)
+            ctk.CTkLabel(right, text=f"👎 {len(dislikes)}", font=(FONT_FAMILY, 12, "bold"), text_color=RED_DARK).pack(anchor="w")
+            if dislikes:
+                grid2 = ctk.CTkFrame(right, fg_color="#1b1b1b")
+                grid2.pack(fill="x")
+                cols2 = 6
+                for i, mid in enumerate(dislikes):
+                    movie = self.graph.movies.get(mid)
+                    if movie:
+                        SmallMovieCard(grid2, movie, self.on_play).grid(row=i // cols2, column=i % cols2, padx=4, pady=4)
+                    else:
+                        ctk.CTkLabel(grid2, text=mid, font=(FONT_FAMILY, 11), text_color=TEXT_GRAY).grid(row=i // cols2, column=i % cols2, padx=4, pady=4)
+
+
+# ============================================================
 # SIRMApp
 # ============================================================
 class SIRMApp(ctk.CTk):
@@ -855,6 +990,17 @@ class SIRMApp(ctk.CTk):
                                      border_color="#444444", text_color=TEXT_WHITE,
                                      font=(FONT_FAMILY, 12))
         search_entry.pack(side="left")
+        
+        # Botones de historial y votos de usuarios
+        ctk.CTkButton(right_bar, text="Historial votos", width=140, height=30,
+                   fg_color="#333333", hover_color="#444444",
+                   font=(FONT_FAMILY, 11, "bold"),
+                   command=self._show_vote_history).pack(side="left", padx=(10, 6))
+
+        ctk.CTkButton(right_bar, text="Votos usuarios", width=130, height=30,
+                   fg_color="#333333", hover_color="#444444",
+                   font=(FONT_FAMILY, 11, "bold"),
+                   command=self._show_all_votes).pack(side="left", padx=(0, 8))
 
         # --- Contenedor principal ---
         self.container = ctk.CTkFrame(self, fg_color=BG_DARK)
@@ -894,6 +1040,18 @@ class SIRMApp(ctk.CTk):
         if self.current_view:
             self.current_view.destroy()
         self.current_view = CatalogView(self.container, self.movies, self._play_movie)
+        self.current_view.pack(fill="both", expand=True)
+
+    def _show_vote_history(self):
+        if self.current_view:
+            self.current_view.destroy()
+        self.current_view = VoteHistoryView(self.container, self.graph, self.current_user, self._show_catalog, self._play_movie)
+        self.current_view.pack(fill="both", expand=True)
+
+    def _show_all_votes(self):
+        if self.current_view:
+            self.current_view.destroy()
+        self.current_view = AllUsersVotesView(self.container, self.graph, self._show_catalog, self._play_movie)
         self.current_view.pack(fill="both", expand=True)
 
     def _play_movie(self, movie):
